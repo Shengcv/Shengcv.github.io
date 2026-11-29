@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search> 
+  
+  
+    
+    <entry>
+      <title>SaKaNa!</title>
+      <link href="/MWriting.html"/>
+      <url>/MWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>SaKaNa!</p><hr><span id="more"></span><blockquote><div align="center"><iframe height="660" src="https://lab.magiconch.com/sakana/"></iframe></div></blockquote>]]></content>
+      
+      
+      <categories>
+          
+          <category> 简单推荐 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 娱乐 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>隔离食用手册!</title>
+      <link href="/LWriting.html"/>
+      <url>/LWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>来看看用手里的菜都能做出什么样的美食吧~</p><hr><span id="more"></span><blockquote><div align="center"><iframe height="820" src="https://cook.yunyoujun.cn"></iframe></div></blockquote>]]></content>
+      
+      
+      <categories>
+          
+          <category> 实用工具 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 烹饪 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>一加手机9008线刷教程</title>
+      <link href="/KWriting.html"/>
+      <url>/KWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>本文整理了一加手机进9008模式线刷的教程,升级or救砖必备技能(数据有损,刷机前需备份)</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>距离我上次正经的写博客已经快过去一年之久了,这期间并不是出了什么事主要就是我懒得写,这hexo静态博客写文章终究还是没有像<a href="http://typecho.org/">typecho</a>这种的动态博客写文章简单,一想到这么麻烦就抵消了想要写作的热情,有博客需求的大伙还是搭个动态网站吧.<br>闲话不多说,马上开始正题!</p><h2 id="前期准备"><a href="#前期准备" class="headerlink" title="前期准备"></a>前期准备</h2><ul><li>线刷包<br>这9008线刷肯定没有卡刷呢么简单,但是也没复杂到哪里去,只要找到了本机适配的线刷包其实就已经完成一半了,毕竟包也不怎么好找,这里我推荐一个网站:<a href="https://yun.daxiaamu.com/OnePlus_Roms/">大侠阿木</a>这里面有很多一加手机官方的ROM,可以直接到这里去下载,我刷了好几次都是从这个网站里下载的包.</li><li>驱动程序<br>线刷首先肯定需要驱动啦,不然手机连电脑一点反应都没有那肯定是不行的了,这里附上需要用到的驱动程序.<ul><li><a href="https://www.aliyundrive.com/s/qBXPWJqpciv">高通USB驱动程序</a></li></ul></li><li>数据线</li><li>刷机软件MsmDownloadTool<br>一般线刷包里都会整合着有,防止没有这里附上软件单独的下载链接.<ul><li><a href="https://www.aliyundrive.com/s/A4QBrHDbcWs">MsmDownloadTool</a></li></ul></li><li><strong>数据备份</strong><br>重中之重在提醒一遍,毕竟谁也不想自己的宝贵数据全部丢失对不对.什么?怎么备份?左转<a href="https://www.baidu.com/">百度搜索</a></li></ul><p>对了驱动程序安装时<strong>格式请选择:WWAN-DHCP</strong>具体样子如下图.</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/K/K1.png" alt="驱动程序" title="驱动程序"></p><h2 id="刷机准备"><a href="#刷机准备" class="headerlink" title="刷机准备"></a>刷机准备</h2><p>前期条件都准备好,那就可以开始刷机的准备了!首先验证驱动程序是否安装到位.</p><ol><li>鼠标右击左下角的win键-打开设备管理器.</li><li>在设备管理器中点击-端口-并展开 <em>(如果没有-端口-选项则直接进行下面步骤)</em> 再将数据线接入电脑USB接口.</li><li>将手机完全关机至震动后,按住音量加和减键 <em>(请勿松开)</em> 再接入数据线.</li><li>查看-端口- <em>(上一步操作中没有端口显示的这时应该会显示出来)</em> 处是否有 <strong>Qualcomm HS-USB QDLoader 9008</strong> 弹出 <em>(如下图)</em><br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K2.jpg" alt="端口" title="端口"></li><li>如果没有驱动程序弹出,请尝试<strong>切换不同的USB接口</strong>或<strong>重新安装驱动程序并重启电脑</strong>,如弹出驱动后有黄色感叹号则<strong>尝试右击修复该程序</strong>.</li><li>待确认驱动可正常弹出,再进行下面的刷机步骤.</li></ol><h2 id="开始刷机"><a href="#开始刷机" class="headerlink" title="开始刷机"></a>开始刷机</h2><p><strong>特别注意:如果您刷入的是氧OS那么在开机之前拔掉SIM卡,进入向导界面后也不要连接互联网和插卡,等到进入正式桌面后再连接互联网和插卡操作</strong>. <em>以防万一,不然卡到验证谷歌登录界面那就GG了</em></p><p><strong>注意:如果线刷包与刷机软件没有在同一文件夹目录下的话会提示这个样子,如下图所示</strong><br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K4.png" alt="提示" title="提示"></p><ol><li>先将手机设备关机,直至手机出现震动提醒.</li><li>在电脑上将刷机包进行解压,并确保刷机包与刷机软件处于同一文件夹内.</li><li>然后在电脑上打开刷机软件MsmDownloadToolV,并运行该程序.</li><li>在初始界面<strong>User type</strong>选项里点击选择<strong>Other</strong>再点击右下方<strong>Next</strong>按钮进入下一个步骤,如下图所示.<br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K3.png" alt="初始界面" title="初始界面"></li><li>进入软件主界面后请确保下图选项选择Target的下面一个选项如<strong>India</strong>,<strong>不要选择Target</strong><br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K5.png" alt="India" title="Inida"></li><li>点击<strong>Start</strong>,开始运行如下图所示.<br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K6.png" alt="start" title="start"></li><li>将数据线一端连接至电脑,再同时按住手机音量加键与减键 <em>(请勿松开按键直到第8步骤)</em> 将数据线接入手机.</li><li>等待刷机软件自动运行下载镜像文件,并执行安装程序,约5秒后可松开音量按键如下图所示.<br><img src="/images/cdn/Shengcv/ShengcvCDN/K/K7.png" alt="开始下载" title="开始下载"></li><li>直到出现文件下载完毕的字样,等待手机重启.<br><strong>特别注意::刷机过程可能持续十分钟左右,在此过程中请勿使用手机或者电脑,如果刷机过程中出现意外情况导致刷机中断,请长按手机音量加键和电源键,强制重启设备至自动关机后,再点击刷机软件的STOP并重新开始步骤6!</strong></li></ol><p><strong>如无问题至此刷机步骤正式完成!</strong></p><h2 id="后记"><a href="#后记" class="headerlink" title="后记"></a>后记</h2><p>以上就是一加手机的9008模式线刷的教程了 <em>升级,救砖都可以这样子刷好(只要找得着刷机包)</em> 只要会了这些操作其实别的高通手机刷机操作也都大同小异,无非也就是刷机软件变一变或者手机进9008模式的方法变一变罢了. <em>大概^_^</em><br>好了,这就是本篇文章的全部内容了,感谢您的翻阅! <em>咕咕咕~</em></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 一加 </tag>
+            
+            <tag> 刷机 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>小空调房</title>
+      <link href="/JWriting.html"/>
+      <url>/JWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>小小空调房，可以为你炎炎夏日带来些许的清凉！</p><hr><span id="more"></span><blockquote><div align="center"><iframe height="820" src="https://ac.yunyoujun.cn/"></iframe></div></blockquote>]]></content>
+      
+      
+      <categories>
+          
+          <category> 实用工具 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 空调 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>ASMR推荐</title>
+      <link href="/IWriting.html"/>
+      <url>/IWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>本文整理了一些我认为不错的ASMR视频和UP主，有兴趣的朋友可以进来看一下。 <strong>2023年10月14日更新</strong></p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p><strong>写在开头：ASMR (Autonomous Sensory Meridian Response)，中文译名为“自发性知觉经络反应”，让我感觉非常舒服的时候也会称之为“颅内高潮”，注意这里所说的“颅内高潮”与性无关。</strong><br>不知从何时起，夜晚的入睡已悄然离不开asmr的帮助，不知你是否也因为种种原因而像我一样稍有失眠呢？今天我就来推荐一下我所喜欢听的asmr来帮助大家啦~<br>我是大概高二的时候开始接触到的，入坑后到现在基本每晚都会听一下，已经成为一种习惯了，从最开始初听的时候真的有种“颅内高潮”的感觉，到现在基本上没有过了，嗯 免疫了……不过听一听还是可以安然入眠的哈哈~<br>不过因为我听的asmr基本都是外网的，所以今天分享的更多的还是YouTube上的up主和视频，B站上应该也有很多搬运的，搜索一下应该也是可以找到的哦~</p><h2 id="Vtuber"><a href="#Vtuber" class="headerlink" title="Vtuber"></a>Vtuber</h2><p>先来推荐一下我喜欢的vtuber的asmr，很好听~</p><h3 id="周防パトラ"><a href="#周防パトラ" class="headerlink" title="周防パトラ"></a>周防パトラ</h3><p>周防パトラ：<a href="https://youtube.com/channel/UCeLzT-7b2PBcunJplmWtoDg">YouTube链接</a><br>パトラ的asmr视频第一次听得时候真的非常舒服！也是因为看了パトラ的视频我才入的坑，最喜欢的是她用碳酸饮料的时候，当时真的能让我“颅内高潮”！咳咳不过现在已经免疫了……免疫之后又喜欢上了她的心音视频，很舒服。<br><em>不知道为啥听心音会让我感到很温馨很容易就睡着了~</em></p><h3 id="めい"><a href="#めい" class="headerlink" title="めい"></a><del>めい</del></h3><p><del>めい：<a href="https://youtube.com/c/MayASMRWhisper">YouTube链接</a></del><br><del>她的耳舔视频真的很不错！！不过最新的视频也是一年前的了，好像已经不再更新了，听听她以往的作品也是很不错的。</del><br><strong>PS:原主好像注销账户了,然后用户名也被抢注?</strong></p><h3 id="西園寺メアリ"><a href="#西園寺メアリ" class="headerlink" title="西園寺メアリ"></a>西園寺メアリ</h3><p>西園寺メアリ：<a href="https://youtube.com/channel/UCwePpiw1ocZRSNSkpKvVISw">YouTube链接</a><br>设定是大姐姐！她的asmr视频也很不错，不过我听得稍微少一点。</p><h3 id="まこと"><a href="#まこと" class="headerlink" title="まこと"></a>まこと</h3><p>まこと：<a href="https://youtube.com/c/rnqqU">YouTube链接</a><br>Vtuber ASMR主播，视频全是asmr系列。<br>声音温柔视频也很有质量，很喜欢的一位vup，视频开头的纯音乐也很好听~我原先还找来着，不过没找着……</p><h3 id="くるみ"><a href="#くるみ" class="headerlink" title="くるみ"></a>くるみ</h3><p>くるみ：<a href="https://youtube.com/channel/UCBJFtEEDnCpz8koPH-nLWUA">YouTube链接</a><br>我把她的asmr视频全听了一遍，非常好听！</p><h3 id="温暖蓬松的ASMR"><a href="#温暖蓬松的ASMR" class="headerlink" title="温暖蓬松的ASMR"></a><del>温暖蓬松的ASMR</del></h3><p><del>温暖蓬松的ASMR：<a href="https://youtube.com/c/TomoeASMR">YouTube链接</a></del><br>专业制作组好几个人共用一个YouTube账户好像，我建的收藏夹里除了パトラ的视频之外，就属这个Vtuber的视频最多了，还有3D形象诶，很可爱！<br><strong>PS:原主更改了用户名,新用户名为 Ursids:<a href="https://www.youtube.com/@ursids">YouTube链接</a></strong></p><h3 id="琥珀ねね"><a href="#琥珀ねね" class="headerlink" title="琥珀ねね"></a>琥珀ねね</h3><p>琥珀ねね：<a href="https://youtube.com/channel/UC3uoOH4N2F4T9FyAGDwM6Ow">YouTube链接</a><br>声音温柔视频质量好形象可爱~</p><h3 id="ラトナ．プテイ"><a href="#ラトナ．プテイ" class="headerlink" title="ラトナ．プテイ"></a><del>ラトナ．プテイ</del></h3><p><del>ラトナ．プテイ:<a href="https://youtube.com/channel/UCIG9rDtgR45VCZmYnd-4DUw">YouTube链接</a></del><br>她的asmr视频也很不错哦~<br><strong>PS:ASMR视频转移到了此账户 プティASMR:<a href="https://www.youtube.com/@RatnaPetit_2nd">YouTube链接</a></strong></p><h3 id="れいきら"><a href="#れいきら" class="headerlink" title="れいきら"></a>れいきら</h3><p>れいきら：<a href="https://youtube.com/c/%E3%82%8C%E3%81%84%E3%81%8D%E3%82%89">YouTube链接</a><br>她的asmr视频比较独特的是apex系列，边打apex边耳舔，键盘声鼠标声音控制的也很好，不会被突然惊吓到，控制力好强啊，到底是如何做到边打游戏边耳舔的呢？</p><h3 id="ある神ちやそ"><a href="#ある神ちやそ" class="headerlink" title="ある神ちやそ"></a><del>ある神ちやそ</del></h3><p><del>ある神ちやそ：<a href="https://youtube.com/channel/UC6Q9DvwrOAXKBesC6p9lj0A">YouTube链接</a></del><br><del>她的耳舔有亿点社社的，听着可能会睡不着……</del><br><strong>PS:账户已不再使用且视频全部删除,好像转生成了ろのみやひなぎく【けもりふ】? <a href="https://www.youtube.com/@ronomiya_hinagiku">YouTube链接</a></strong></p><h3 id="姬熊リぽん"><a href="#姬熊リぽん" class="headerlink" title="姬熊リぽん"></a><del>姬熊リぽん</del></h3><p><del>姬熊リぽん：<a href="https://youtube.com/channel/UC6HjtF2rHZO8gAsX5FXF-Kg">YouTube链接</a></del><br><del>她的asmr视频也还不错</del><br><strong>PS:2023.9.30停止活动了,原ASMR视频已全部删除.</strong></p><hr><p>好了以上就是我所推荐的vtuber了，(不要问我为什么前十一位都是日本的……)</p><h2 id="UP主"><a href="#UP主" class="headerlink" title="UP主"></a>UP主</h2><p>接下来推荐一下我所喜欢的UP主。</p><h3 id="asmr-zeitgeist"><a href="#asmr-zeitgeist" class="headerlink" title="asmr zeitgeist"></a>asmr zeitgeist</h3><p>asmr zeitgeist：<a href="https://youtube.com/c/asmrzeitgeist">YouTube链接</a><br>因为他带的帽子上有个很明显的沙漏图案，所以大家都喜欢叫他沙漏哥，他的视频可以说是非常的出色了，特效之类的非常好很有自己的个性，几乎所有触发音他都做了一遍，总之很喜欢听他的视频！<br><strong>PS:沙漏哥永远滴神</strong></p><h3 id="MassageASMR"><a href="#MassageASMR" class="headerlink" title="MassageASMR"></a><del>MassageASMR</del></h3><p>MassageASMR：<a href="https://youtube.com/c/MassageASMR">YouTube链接</a><br>俗称德叔，他的视频也很有自己的个性，值得一听。<br><strong>PS:悲报评论区里说他好像去世了,账户也一年没更新了.</strong></p><h3 id="VitoASMR"><a href="#VitoASMR" class="headerlink" title="VitoASMR"></a>VitoASMR</h3><p>VitoASMR：<a href="https://youtube.com/c/VitoASMR">YouTube链接</a><br>我虽然不熟悉他，但是他的视频也很有特色哦。</p><h3 id="JG-ASMR"><a href="#JG-ASMR" class="headerlink" title="JG ASMR"></a><del>JG ASMR</del></h3><p><del>JG ASMR ：<a href="https://youtube.com/c/JGASMRHighQualityChannel">YouTube链接</a></del><br>我比较喜欢叫他韩国化妆品毁灭大师，他还有很多混剪类视频可以听一听。<br><strong>PS:原主更换了用户名,新的为 JGASMR:<a href="https://www.youtube.com/@JGASMR">YouTube链接</a></strong></p><h3 id="ASMR-PPOMO"><a href="#ASMR-PPOMO" class="headerlink" title="ASMR PPOMO"></a>ASMR PPOMO</h3><p>ASMR PPOMO：<a href="https://youtube.com/c/%EB%BD%80%EB%AA%A8">YouTube链接</a><br>韩国小姐姐，视频做的很不错。</p><h3 id="Hatomugi-ASMR"><a href="#Hatomugi-ASMR" class="headerlink" title="Hatomugi ASMR"></a>Hatomugi ASMR</h3><p>Hatomugi ASMR：<a href="https://youtube.com/channel/UCue0AhOm8SARARIcT-0mE1w">YouTube链接</a><br>她的视频也不错的呐~</p><hr><p>因为我看的up主也不是很多，所以大概我认为很优秀的就这些了，接下来推荐几个单独的视频。<br><a href="https://youtu.be/Zd33yxjGKcg">3D ASMR视频</a><br><a href="https://youtu.be/gBVYZCUiPYI">田中和鈴木的ASMR视频</a><br><a href="https://youtu.be/KpF2ZJvjWc4">也是田中和鈴木的ASMR视频！</a><br><a href="https://youtu.be/CVW4Qb01rTc">不正经的ASMR，很不正经</a></p><hr><p>好啦，推荐目前就先这些，以后也许还会再更新吧~<br>对了，晚上听asmr的话推荐买一个专用的耳机，侧睡不压耳朵的那种很舒服的！<br>在最后的最后给大家推荐一个网站，<a href="https://japaneseasmr.com/">JapaneseASMR</a> <strong>慎入~</strong></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 简单推荐 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 助眠 </tag>
+            
+            <tag> ASMR </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>暗影精灵5清灰换硅脂</title>
+      <link href="/HWriting.html"/>
+      <url>/HWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>买了一年的电脑，风扇部位已经全都是灰了散热性能也持续拉垮，这不今天我就又又来捣鼓这台暗影精灵5啦(希望永远也被我捣鼓不坏~</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>先准备好要用到的东西</p><ul><li>工具<ul><li>撬棒</li><li>十字螺丝刀</li><li>一字螺丝刀</li><li>毛刷</li><li>酒精棉片</li><li>气吹</li><li>纸巾</li></ul></li></ul><p>大概就是这些了，如果有些东西没有的话也可以找其他物品代替。<br>硅脂的话我用的是<strong>信越7921</strong>对，就是超级难涂的那个平民神器qwq</p><h2 id="正式开工"><a href="#正式开工" class="headerlink" title="正式开工"></a>正式开工</h2><h3 id="大拆特拆"><a href="#大拆特拆" class="headerlink" title="大拆特拆"></a>大拆特拆</h3><p>先把笔记本翻过来，可以看到我这台电小暗已经吃满灰尘了QAQ</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H14.jpg" alt="D壳" title="D壳"></p><p>小暗的D壳有**8颗螺丝，**全部拧下来后在侧边找到缝隙比较大的地方，用撬棒插进去慢慢翘起四周很容易就能翘开D壳了。</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H15.jpg" alt="D壳" title="D壳"></p><p>取下D壳后第一步<strong>拆电池！！<strong>一定要先拆电池，电池上有</strong>4颗固定的螺丝</strong>拧下后用撬棒在边上一撬就取下来了，注意取下电池后还没完，把笔记本正过来**按几下电源键释放一下主板剩余电量！**之后就可以安心的开始拆机啦~<br>来看看我这风扇的灰，简直超级多啊，搞得我风扇都快转不动了。</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H12.jpg" alt="风扇" title="风扇"></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H13.jpg" alt="风扇" title="风扇"></p><p>笔记本上装电池的这边朝向自己，咱们先来拆右边的风扇，右边相对好拆一些~<br>先拧下来<strong>3颗风扇骨架螺丝</strong>把风扇骨架取下来，取的时候要小心一点边往散热鳍片那里推边扭一扭就取下来了，之后再拧下来<strong>2颗风扇螺丝</strong>和<strong>1颗M2固态螺丝</strong>因为固态下面也有风扇的一部分，被固态压着了，都拧下来后先把固态拿走然后风扇上面还有一层胶带直接撕掉就可以了。终于可以开始取风扇啦，把风扇往外轻轻的抽几下就能取下来了，不要忘记<strong>拔风扇排线</strong>哦！取下来后就能看到散热鳍片的灰尘有多少了。<br>先来看看我这的灰。<br><strong>右边散热鳍片</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H10.jpg" alt="右边散热鳍片" title="右边散热鳍片"></p><p><strong>左边散热鳍片</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H11.jpg" alt="左边散热鳍片" title="左边散热鳍片"></p><p>超级多都快把出风口堵死了，不过我们现在还不能清理这出风口，等会儿把铜管取下来后就能痛快的清理啦，如果不换硅脂的话那现在就可以用纸巾和毛刷清灰了，就是会清的不自在一些，因为没取下来。<br>好了咱再来拆左边的风扇，和右边一样先拧下来<strong>3颗风扇骨架螺丝</strong>把风扇骨架取下来，这里要注意的是<strong>有一条很粗的排线穿过了风扇骨架，<strong>我们需要先把</strong>那条排线拔下来</strong>再取骨架，取下来后再拧下来<strong>2颗风扇螺丝，<strong>就能很顺利的把风扇取下来了，<strong>别忘了拔风扇排线~</strong><br><strong>风扇这块总共有11颗螺丝</strong><br>先把风扇这些东西放一边，我们来继续拆！需要换硅脂的朋友们往下看。<br>铜管上面有</strong>8颗螺丝</strong>都拧下来后，从鳍片那里一抬就很轻松的取下来了。</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H9.jpg" alt="铜管" title="铜管"></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H7.jpg" alt="处理器" title="处理器"></p><p>取下来后再用纸巾<strong>擦掉处理器上面残留的硅脂，铜管上面也要擦掉。</strong><br>接下来就开始痛快的清灰之路了，用毛刷把铜管上左右侧散热鳍片那里痛痛快快的刷吧，能刷多干净就刷多干净，之后再用气吹多吹几下，循环几次就能清理的非常干净。然后在清理风扇先用毛刷刷几下，再用小的一字螺丝刀垫上酒精棉片，来擦扇叶上的灰尘，擦完灰再刷一刷就能很干净了。<br><strong>清灰之前</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H5.jpg" alt="风扇" title="风扇"></p><p><strong>清灰之后</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H4.jpg" alt="风扇" title="风扇"></p><p>接下来就开始涂硅脂啦！来看看我涂的.</p><p><img src="/images/cdn/Shengcv/ShengcvCDN/H/H6.jpg" alt="涂硅脂" title="涂硅脂"></p><p>因为听闻7921超级难涂抹，所以我干脆不抹了，直接拿铜管压就完事了，奥利给！干了！兄弟们！！qwq<br>这次我涂的还是有亿点多，大家一定要注意少涂亿些qwq</p><h3 id="大装特装"><a href="#大装特装" class="headerlink" title="大装特装"></a>大装特装</h3><p>怎么拆下来的就怎么装回去，我这里就不再赘述了，只需要注意一点的就是，风扇骨架超级难装回去，一定要小心，不要撞歪了散热鳍片qwq如果还是弯了，就看着自己掰回去吧qwq<br>最后让我来康康是谁装回去还多出来几个螺丝，哈哈。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 电脑 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>延安精神概论</title>
+      <link href="/GWriting.html"/>
+      <url>/GWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>本文整理了智慧树网2020年学习课程《延安精神概论》的章节测试参考答案,希望能帮到有需要的人。</p><hr><span id="more"></span><h2 id="第一章单元测试"><a href="#第一章单元测试" class="headerlink" title="第一章单元测试"></a>第一章单元测试</h2><p>**1、**中共中央撤离延安后仍坚持留在陕北，目的是（）<br>答案：<strong>牵制敌人，减轻其他战场的压力</strong><br>**2、**转战陕北期间，全国解放战争出现了什么局面（）<br>答案：<strong>进入战略进攻阶段</strong><br>**3、**以下事件不是发生在党中央转战陕北途中的是（）<br>答案：<strong>七届二中全会</strong><br>**4、**转战陕北的意义（）<br>答案：<strong>进一步牵制打击了敌人，指挥全国解放战争胜利进军，促进了革命最后胜利</strong><br>**5、**中国革命在延安时期取得巨大成就是因为中国共产党坚持（）的思想路线<br>答案：<strong>实事求是</strong></p><h2 id="第二章单元测试"><a href="#第二章单元测试" class="headerlink" title="第二章单元测试"></a>第二章单元测试</h2><p><em><em>1、<strong>六届六中全会后，中共中央政治局做出的（）中指出……</strong></em>（省略…懒得打字了）</em>**<br>答案：<strong>《关于巩固党的决定》</strong><br>**2、**毛泽东在《&lt;共产党人&gt;发刊词》中指出党在中国革命中的“三大法宝”不包括（）<br>答案：<strong>群众路线</strong><br>*<em>3、<strong>毛泽东在《中国革命和中国共产党》……</strong></em>（省略…别问，问就是懒得打字）***无产阶级通过（）这一先锋队实现对革命的领导<br>答案：<strong>中国共产党</strong><br><strong>4、<strong>下列哪一篇文章是刘少奇对毛泽东党建思想的发展（）<br>答案：</strong>《论共产党员的修养》</strong><br><strong>5、<strong>下列哪一篇文章是陈云对毛泽东党建思想的发展（）<br>答案：</strong>《怎样做一个共产党员》</strong></p><h2 id="第三章单元测试"><a href="#第三章单元测试" class="headerlink" title="第三章单元测试"></a>第三章单元测试</h2><p>**1、**中共七大召开的时间（）<br>答案：<strong>1945年4月</strong><br>**2、**毛泽东和党中央转战陕北的时间（）<br>答案：<strong>1947年3月</strong><br><strong>3、<strong>1942年10月毛泽东为延安平剧院题字（）<br>答案：</strong>“推陈出新”</strong><br><strong>4、<strong>1947年10月转战陕北的毛泽东在看完晋剧《反徐州》后，题词（）<br>答案：</strong>“与时并进”</strong><br>**5、**胡乔木曾经担任过谁的秘书（）<br>答案：<strong>毛泽东</strong></p><h2 id="第四章单元测试"><a href="#第四章单元测试" class="headerlink" title="第四章单元测试"></a>第四章单元测试</h2><p><strong>1、<strong>大生产运动期间，中共中央和毛泽东提出了（）开展劳动互助的方针。<br>答案：</strong>“组织起来”</strong><br>*<em>2、<strong>1942年10月，中共中央西北局高级……</strong></em>（略）***而建设的任务就是（）两大工作，其中生产更有决定性。”<br>答案：<strong>生产与教育</strong><br><strong>3、<strong>以下哪篇文章不是毛泽东领导大生产运动的过程中发表的（）<br>答案：</strong>《永远保持艰苦奋斗的作风》</strong><br><strong>4、<strong>为了保证大生产运动发展的正确方向，……</strong>*（略）*<strong>中共中央和边区政府坚决实行（）的方针。<br>答案：</strong>”以农业为第一“</strong><br>*<em>5、<strong>在落实“发展经济，保障供给”……</strong></em>（略）***下列哪一项不属于这三项措施之一（）<br>答案：<strong>发展公营经济，对生产物资实行集中分配</strong></p><h2 id="第五章单元测试"><a href="#第五章单元测试" class="headerlink" title="第五章单元测试"></a>第五章单元测试</h2><p>**1、**中国人民抗日军政大学，也简称为“抗大”，是由1933年党中央在（）瑞金创办的中央红军学校发展而来的。<br>答案：<strong>江西</strong><br><strong>2、</strong>“西安事变”的时间是（）<br>答案：<strong>1936年12月</strong><br>**3、**中共一大13位代表中，最终与毛泽东一起站在了开国大典的城楼上的是（）<br>答案：<strong>董必武</strong><br>**4、**曾任中央党校副校长，也是“延安五老“之一的是（）<br>答案：<strong>谢觉哉</strong><br>**5、**1942年毛泽东为中共中央党校制定了（）的校训。<br>答案：<strong>实事求是，不尚空谈</strong></p><h2 id="第六章单元测试"><a href="#第六章单元测试" class="headerlink" title="第六章单元测试"></a>第六章单元测试</h2><p><em><em>1、<strong>在延安整风运动和劳模运动掀起高潮的……</strong></em>（略）<em><strong>确立了（）这个党的根本工作路线……</strong></em>（略）</em>**<br>答案：<strong>群众路线</strong><br><em><em>2、<strong>在陕甘宁边区第二届劳动英雄与……</strong></em>（略）<em><strong>毛泽东发表的（）的演讲……</strong></em>（略）</em>**<br>答案：<strong>《两三年内完全学会经济工作》</strong><br><em><em>3、<strong>在“劳模大运动”的过程中涌现出来的一代劳模与孕育形成的（）……</strong></em>（略）</em>**<br>答案：<strong>劳模精神</strong><br><strong>4、</strong>“劳模大运动”给予后人最根本的启示是：（）是战胜一切艰难险阻的法宝。<br>答案：<strong>依靠人民群众</strong><br><strong>5、</strong>“劳模运动”历史的结束，并不等于评奖劳模工作的完结。（），边区政府……<em><strong>（略）</strong></em><br>答案：<strong>1946年10月</strong></p><h2 id="第七章单元测试"><a href="#第七章单元测试" class="headerlink" title="第七章单元测试"></a>第七章单元测试</h2><p><strong>1、<strong>毛泽东第一次系统地阐述社会主义社会矛盾问题的著作是（）<br>答案：</strong>《关于正确处理人民内部矛盾的问题》</strong><br><strong>2、<strong>毛泽东在1937年所写的，为实事求是思想路线奠定理论基础的著作是（）<br>答案：</strong>《实践论》和《矛盾论》</strong><br>**3、**毛泽东在《矛盾论》中指出：“共性个性、结对相对的道理，是关于事物矛盾的问题的精髓，不懂得它，就等于抛弃了辩证法。”这说明（）<br>答案：<strong>共性寓于个性之中，个性不能脱离共性</strong><br>**4、**毛泽东在《矛盾论》中指出：矛盾问题的精髓是（）<br>答案：<strong>矛盾的普遍性和特殊性</strong><br><strong>5、<strong>下列关于《矛盾论》表述正确的是（）<br>答案：</strong>《矛盾论》最终收入《毛泽东选集》第一卷</strong></p><h2 id="第八章单元测试"><a href="#第八章单元测试" class="headerlink" title="第八章单元测试"></a>第八章单元测试</h2><p>**1、**保持共产党人的本色，加强反腐倡廉建设，需大力弘扬延安精神，而党在事业上面临的考验不包括以下哪一项（）<br>答案：<strong>理论结合实际考验</strong><br>**2、**从战胜挑战和现实需要看延安精神的当代价值，首先要（），坚持和发展中国特色社会。<br>答案：<strong>道路自信</strong><br>**3、**中国特色社会主义道路，即是（）的继承和发展，又是实现（）的必由之路<br>答案：<strong>新民主主义道路、中国梦</strong><br>**4、**改革开放只有进行时，没有完成时，改革开放始终是一个（）。<br>答案：<strong>选①②③</strong><br>**5、**落实以（）的执政导向，更好的维护和实现人民的利益要求，需要大力弘扬延安精神。<br>答案：<strong>以人民为中心</strong></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 生活随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 答案 </tag>
+            
+            <tag> 知到 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>军事理论综合版</title>
+      <link href="/FWriting.html"/>
+      <url>/FWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>本文整理了智慧树网2020年学习课程《军事理论综合版》的章节测试参考答案,希望能帮到有需要的人。</p><hr><span id="more"></span><h2 id="见面课测验"><a href="#见面课测验" class="headerlink" title="见面课测验"></a>见面课测验</h2><p><strong>我国周边安全环境</strong><br>**1、**当前，中日钓鱼岛争问题的最深刻的本质是<br>答案：<strong>美国离间中日关系、遏止中国崛起的一个着力点</strong><br>**2、**中美冲突的本质是？<br>答案：<strong>地缘政治、经济利益的对抗</strong><br>**3、**美国全球战略重心向亚太地区转移：<br>答案：<strong>需一个较长时期才可能完成</strong><br>**4、**美国全球战略重心向亚太地区权转移的主要原因<br>答案：<strong>是美国经济发展的内在需求</strong><br>**5、**美国精英阶层对中、俄威胁的判断是<br>答案：<strong>中国是最主要、最长远的威胁；俄罗斯是最主要、最紧迫、最直接的威胁</strong></p><p><strong>中国传统战略思想研究</strong><br><strong>1、</strong>“战略思想”是<br>答案：<strong>指导战役和战斗的理性认识</strong><br><strong>2、</strong>“上兵伐谋，其次伐交，其次伐兵，其下攻城”的含义：<br>答案：<strong>打仗是先用谋略，再用外交，再打击敌人的军队，最后攻克敌人的城市</strong><br><strong>3、</strong>《汉中对》是：<br>答案：<strong>刘邦对韩信的对话</strong><br><strong>4、</strong>“尊王攘夷”是谁提出的？<br>答案：<strong>管仲</strong><br>**5、**项羽失败的最根本的原因<br>答案：<strong>一系列战略决策的错误</strong><br>**6、**传统谋略思想中的“守柔”的内涵是<br>答案：<strong>韬光养晦，伺机进攻</strong></p><h2 id="第一章单元测试"><a href="#第一章单元测试" class="headerlink" title="第一章单元测试"></a>第一章单元测试</h2><p>**1、**公元13世纪上半叶征服基辅罗斯的游牧帝国是<br>答案：<strong>蒙古帝国</strong><br>**2、**依据联合国海洋法公约，一个远洋小岛最大可拥有的领海面积可达（）多平方公里<br>答案：<strong>1500</strong><br>**3、**中国战略地理的特点是：既是一个陆上大国，又是一个（）,是一个陆海兼备的大国<br>答案：<strong>海洋大国</strong><br>**4、**下列国家既是我国的陆上邻国又是海上邻国的是<br>答案：<strong>越南</strong><br>**5、**太空安全对下列哪些领域有影响？<br>答案：<strong>全选</strong><br>**6、**习主席总体安全观的基本内容是？<br>答案：<strong>以政治安全为根本；以军事、文化、社会安全为保障；以人民安全为宗旨；以经济安全为基础</strong><br>**7、**冷战以后美国发动的战争有？<br>答案：<strong>科索沃战争；伊拉克战争；海湾战争</strong><br>**8、**东盟国家与我有岛屿争端的国家有？<br>答案：<strong>菲律宾；马来西亚；越南</strong><br>**9、**与我国陆地接壤的国家数量，下列选项错误的是？<br>答案：<strong>13；12；11</strong><br>**10、**恐怖主义的发展趋势是？<br>答案：<strong>全球化；分散化；网络化</strong></p><h2 id="第二章单元测试"><a href="#第二章单元测试" class="headerlink" title="第二章单元测试"></a>第二章单元测试</h2><p>**1、**中国国防的主体是<br>答案：<strong>国家，包括全体国民</strong><br>**2、**判断题<br>答案：<strong>对</strong><br>**3、**瑞士1815年宣布中立以来，已经200多年没有战争，但现在每年仍投入国防费54亿美元（人均655.7美元，中国人均105美元）。有人说必要，有人说不必要。你认为必要还是不必要？<br>答案：<strong>必要</strong><br>**4、**国家的国防实力等于<br>答案：<strong>综合国力×民族精神</strong><br>**5、**全世界几乎一切大中小帝国主义国家都侵略过我国，其主要原因是<br>答案：<strong>中国社会制度腐败，经济技术落后</strong><br>**6、**下列国家国防的类型正确的有？<br>答案：<strong>中国：防御型；美国：扩张型；日本：联盟型；瑞士：中立型</strong><br>**7、**下列选项不是我国成功爆炸第一颗原子弹的时间的是？<br>答案：<strong>1965年11月16日；1964年11月16日；1965年10月16日</strong><br>**8、**国防动员的基本内容包括什么？<br>答案：<strong>全选</strong><br>**9、**公民在国防动员中应尽的责任和义务？<br>答案：<strong>接受国防教育；履行国防勤务义务；依照法律服兵役</strong><br>**10、**中国武装力量是指什么，下列选项错误的是？<br>答案：<strong>中国人民解放军和民兵；中国人民解放军和中国人民武装警察部队；中国人民解放军的陆军、海军、空军、火箭军</strong></p><h2 id="第三章单元测试"><a href="#第三章单元测试" class="headerlink" title="第三章单元测试"></a>第三章单元测试</h2><p>**1、**克劳塞维茨是哪个国家的军事思想家？<br>答案：<strong>普鲁士</strong><br>**2、**创立海权论并成为世界最著名海军战略理论家的是（）海军上校马汉。<br>答案：<strong>美国</strong><br>**3、**克劳塞维茨亲身经历了哪场伟大战争？<br>答案：<strong>拿破仑战争</strong><br>**4、**在哪场战争之后，美国军事教育界开始重视学习《战争论》<br>答案：<strong>越南战争</strong><br>**5、**马汉最初是在对（ ）研究的基础上萌发了海权论思想。<br>答案：<strong>布匿战争</strong><br><strong>6、</strong>《战争论》提出的最精彩的思想有<br>答案：<strong>打敌重心；战争是政治的继续；进攻顶点</strong><br>**7、**马汉认为具有下列特性的民族有利于发展海权？<br>答案：<strong>冒险精神；贸易的欲望</strong><br>**8、**克劳塞维茨的“攻势防御”思想是指<br>答案：<strong>要用巧妙的的打击构成防御的盾；要把进攻和防御紧密结合</strong><br>**9、**马汉认为下列因素影响“海权“的争夺？<br>答案：<strong>政府性质；方便进入海洋的地理位置</strong><br><strong>10、</strong>“海权“的主要内涵是哪些？<br>答案：<strong>海上武装力量；海洋方向的综合实力；海上经济力量</strong></p><h2 id="第四章单元测试"><a href="#第四章单元测试" class="headerlink" title="第四章单元测试"></a>第四章单元测试</h2><p>**1、**第二次世界大战，苏联参战打了多长时间？<br>答案：<strong>4年零2个月</strong><br>**2、**第二次世界大战，美国参战打了<br>答案：<strong>3年零9个月</strong><br>**3、**中国人民的抗日战争共打了<br>答案：<strong>14年</strong><br>**4、**中国人民以巨大民族牺牲支撑了世界反法西斯战争的东方主战场。共伤亡（）万人？<br>答案：<strong>3500</strong><br>**5、**国民党军队歼灭日军约（）万人。<br>答案：<strong>53</strong><br>**6、**中国共产党在抗日战争中的“中流砥柱“作用体现在以下方面<br>答案：<strong>统一战线；先锋模范作用；理论指导</strong><br>**7、**抗日战争中的战绩统计：国民党军队歼灭日军总数（）共产党军队歼灭日军总数（）共产党军队歼灭伪军总数（）<br>答案：<strong>53万、52.7万、117万</strong><br>**8 、**毛泽东军事思想的核心内容<br>答案：<strong>全选</strong><br>**9、**以下哪些是发生在井冈山时期的？<br>答案：<strong>三湾改编；“支部建在连上”</strong><br>**10、**毛泽东主席给红军规定的“三大任务“是？<br>答案：<strong>生产队；工作队；战斗队</strong></p><h2 id="第五章单元测试"><a href="#第五章单元测试" class="headerlink" title="第五章单元测试"></a>第五章单元测试</h2><p>**1、**以舰载机为主要武器并作为其海上活动基地的大型水面战斗舰艇是<br>答案：<strong>航空母舰</strong><br>**2、**以下哪一个不属于“宙斯盾”作战系统分系统的是<br>答案：<strong>电子对抗分系统</strong><br><strong>3、<strong>以下哪一个不属于舰载防空导弹系统的是<br>答案：</strong>“白蛉”</strong><br>**4、**我国2015年“9.3胜利日”大阅兵，参阅装备中新型武器装备占（）向世界展现了我国军事科技的最新成果和先进水平。<br>答案：<strong>84%</strong><br>**5、**美国在（）年研制出世界上第一台电子计算机，主要用于计算弹道导弹参数。<br>答案：<strong>1946</strong><br>**6、**美国福特级核动力航母的优势是？<br>答案：<strong>电磁弹射；支持激光武器；需要的人员少</strong><br><strong>7、<strong>以下哪一个选项的反舰导弹是不属于中国的？<br>答案：</strong>“白蛉”、“红宝石”反舰导弹；“花岗岩”反舰导弹；“战斧”、“鱼叉”反舰导弹</strong><br>**8、**航母战斗群必须具备以下能力<br>答案：<strong>反潜；综合补给；防空</strong><br>**9、**下列哪个不是我国的舰载中远程防空导弹？<br>答案：<strong>东26；歼20；歼14</strong><br>**10、**我军反航母利器和我军争夺制空权的利器分别（）和（），以下选项错误的是？<br>答案：<strong>海红9、歼20；东26、海红9；歼20、东26</strong></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 生活随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 答案 </tag>
+            
+            <tag> 知到 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>100个最实用的网站</title>
+      <link href="/EWriting.html"/>
+      <url>/EWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>本文整理了一个列表:关于互联网上最实用的网站.</p><hr><span id="more"></span><p>偶然间发现的一篇文章,其中介绍了很多非常实用的网站和网络应用,觉得很有价值所以就转载了过来.<br>原文:<a href="https://www.iyouport.org/%E8%BF%99%E9%87%8C%E6%98%AF100%E4%B8%AA%E6%9C%80%E5%AE%9E%E7%94%A8%E7%9A%84%E7%BD%91%E7%AB%99%EF%BC%9A%E4%B9%9F%E8%AE%B8%E6%82%A8%E7%94%A8%E5%BE%97%E5%88%B0/">iYouPort</a></p><h2 id="实用的网站"><a href="#实用的网站" class="headerlink" title="实用的网站"></a>实用的网站</h2><p>1、<a href="https://archive.is/">archive</a> —— 拍摄任何网页的快照，即使原始页面消失了，该快照也将永远存在。这对<strong>存档证据</strong>来说很重要。</p><ul><li><strong>相关技巧</strong>:<ul><li>《<a href="https://www.iyouport.org/%e7%95%99%e4%b8%8b%e8%af%81%e6%8d%ae%ef%bc%9a%e5%a6%82%e4%bd%95%e5%ad%98%e6%a1%a3%e5%bc%80%e6%ba%90%e6%9d%90%e6%96%99%ef%bc%9fosint/">留下证据：如何存档开源材料？</a>》</li><li>《<a href="https://www.iyouport.org/%e6%89%8b%e6%85%a2%e6%97%a0%ef%bc%9a%e5%a6%82%e4%bd%95%e6%8a%a2%e5%9c%a8%e4%bf%a1%e6%81%af%e8%a2%ab%e9%81%ae%e6%8c%a1%e3%80%81%e6%b1%a1%e6%9f%93%e6%88%96%e5%ae%8c%e5%85%a8%e6%b6%88%e5%a4%b1%e4%b9%8b/">手慢无：如何抢在信息被遮挡、污染或完全消失之前捕获它们？</a>》</li></ul></li></ul><p>2、<a href="https://www.autodraw.com/">autodraw</a> —— 创作徒手涂鸦，并观看它们神奇地转化为由机械学习驱动的精美图画。<strong>活动家的宣传</strong>可以使用这类吸睛度高的方法来实践。</p><p>3、<a href="https://fast.com/en/">fast</a> —— 检查您当前的互联网连接速度。</p><p>4、<a href="https://slides.com/">slides</a> —— 创建像素完美的幻灯片，并将演示文稿广播到任何地方、任何规模的观众。擅长写教程的朋友，这个东西您可能会喜欢。</p><ul><li>更多《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%b0%86%e6%82%a8%e7%9a%84google%e5%b9%bb%e7%81%af%e7%89%87%e6%bc%94%e7%a4%ba%e6%96%87%e7%a8%bf%e5%8f%98%e6%88%90%e8%a7%86%e9%a2%91%e5%92%8cgif%ef%bc%9f/">如何将您的Google幻灯片演示文稿变成视频和GIF？</a>》</li></ul><p>5、<a href="https://screenshot.guru/">screenshot</a> —— 在手机和台式机上拍摄的<strong>高分辨率网页截图</strong>。不仅可以存档，也可以跨墙传播（或者从暗网到明网），您懂的。</p><p>6、<a href="https://dictation.io/">dictation</a> —— 在浏览器中进行准确，快速的语音识别。</p><p>7、<a href="https://reverse.photos/">reverse</a> —— 上传图片并在网络上查找类似图片。这是开源情报最重要的能力之一:<strong>反向图像搜索的工具</strong>。它的便捷在于，您可以在手机上操作。</p><ul><li><strong>反向图像搜索领域相关工具和技巧的介绍</strong>:<ul><li>《<a href="https://www.iyouport.org/%e4%bf%a1%e6%81%af%e9%aa%8c%e8%af%81%ef%bc%9a%e5%a6%82%e4%bd%95%e8%87%aa%e5%8a%a8%e5%8f%8d%e5%90%91%e5%9b%be%e7%89%87%e6%90%9c%e7%b4%a2-youtube-%e5%92%8c-vimeo-%e7%9a%84%e8%a7%86%e9%a2%91%ef%bc%9f/">信息验证：如何自动反向图片搜索 YouTube 和 Vimeo 的视频？</a>》</li><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%af%b9%e8%a7%86%e9%a2%91%e8%bf%9b%e8%a1%8c%e5%bc%80%e6%ba%90%e6%83%85%e6%8a%a5%e8%b0%83%e6%9f%a5%e5%92%8c%e4%bf%a1%e6%81%af%e9%aa%8c%e8%af%81%ef%bc%9a%e6%8e%a8%e8%8d%90%e5%a5%bd/">如何对视频进行开源情报调查和信息验证：推荐好用的工具</a>》</li><li>《<a href="https://www.iyouport.org/%e6%90%9c%e5%9b%be%e5%8a%9f%e8%83%bd%e5%93%aa%e5%ae%b6%e5%bc%ba%ef%bc%9f%e5%9b%be%e5%83%8f%e9%aa%8c%e8%af%81%e6%96%b9%e6%b3%95%e7%9a%84%e8%83%bd%e5%8a%9b%e5%af%b9%e6%af%94/">搜图功能哪家强？图像验证方法的能力对比</a>》</li></ul></li></ul><p>8、<a href="http://copychar.cc/">copychar</a> —— 复制键盘上没有的特殊字符和表情符号。</p><p>9、<a href="http://codeacademy.com/">codeacademy</a> —— 在线学习<strong>编码</strong>的最佳场所。</p><p>10、<a href="https://www.noisli.com/">noisli</a> —— 制造环境声帮助您提高注意力和生产力。</p><p>11、<a href="https://www.iconfinder.com/">iconfinder</a> —— 适合各种项目的数百万个<strong>图标</strong>。您也可以尝试 <a href="https://icons8.com/">icons8</a> 和 <a href="https://www.flaticon.com/">flaticon</a></p><p>12、<a href="http://virusscan.jotti.org/en">jotti</a> —— 扫描任何可疑文件或电子邮件附件中是否有病毒。</p><ul><li><strong>防御技术</strong>《<a href="https://www.iyouport.org/%e7%b3%bb%e7%bb%9f%e8%a2%ab%e6%94%bb%e5%87%bb%e3%80%81%e7%94%a8-tor-%e8%a2%ab%e9%92%93%e9%b1%bc%e3%80%81%e5%a5%bd%e5%a5%87%e5%ae%b3%e6%ad%bb%e7%8c%ab%ef%bc%8c%e6%80%8e%e4%b9%88%e5%8a%9e%ef%bc%9f/">系统被攻击、用 Tor 被钓鱼、好奇害死猫，怎么办？- 把危险隔离出去</a>》</li></ul><p>13、<a href="https://www.wolframalpha.com/">wolframalpha</a> —— 一个很厉害的搜索引擎，你几乎能找到一切调查线索和答案。在 <a href="https://www.labnol.org/internet/wolfram-alpha-tricks/17752/">wolfram tips</a> 查看更多解释。</p><ul><li><strong>搜索大全</strong>《<a href="https://www.iyouport.org/%e5%a6%82%e6%9e%9c%e4%bd%a0%e6%93%85%e9%95%bf%e6%90%9c%e7%b4%a2%ef%bc%8c%e4%bd%a0%e8%83%bd%e6%89%be%e5%88%b0%e4%b8%80%e5%88%87%ef%bc%9a%e6%b2%a1%e6%9c%89%e8%b0%b7%e6%ad%8c%e7%9a%84%e5%bc%ba%e5%a4%a7/">如果你擅长搜索，你能找到一切：没有谷歌的强大搜索世界</a>》</li></ul><p>14、<a href="http://www.flightstats.com/">flightstats</a> —— 跟踪全球机场的<strong>航班状态</strong>。对于调查来说也很有用。</p><p>15、<a href="https://unsplash.com/">unsplash</a> —— 绝对<strong>免费</strong>的最佳下载图像的地方。</p><p>16、<a href="https://videos.pexels.com/">videos.pexels</a> —— <strong>免费高清视频</strong>在线库，您可以在任何地方使用。另请参阅 <a href="https://www.videvo.net/">videvo.net</a></p><p>17、<a href="http://everytimezone.com/">everytimezone</a> —— 查找全球时区的最简单方法。没有其他同类产品那么混乱。</p><p>18、<a href="http://e.ggtimer.com/">e.ggtimer</a> —— 一个简单的在线计时器，可满足您的日常需求。</p><p>19、<a href="https://www.random.org/">random</a> —— 在线掷骰子。如果您需要选择<strong>随机数</strong>的话在这里获得帮助。</p><p>20、<a href="http://new.myfonts.com/WhatTheFont/">myfonts</a> —— 上传任何文字的图片并快速确定字体系列。</p><p>21、<a href="https://fonts.google.com/">fonts.google</a> —— 最好的<strong>开源字体</strong>集合，您可以不受限制地在任何地方使用。</p><p>22、<a href="https://fontstruct.com/">fontstruct</a> —— 绘制并构建自己的字体，并在任何应用程序中使用它们。</p><p>23、<a href="https://www.calligraphr.com/en/">calligraphr</a> —— 将您的笔迹或书法转换为在线字体。</p><p>24、<a href="http://exif.regex.info/">regex</a> —— 查找隐藏在照片中的<strong>EXIF数据</strong>。<a href="https://www.iyouport.org/%e9%83%bd%e6%98%af%e5%b7%a5%e5%85%b7%ef%bc%8c%e4%bb%8e%e8%87%aa%e6%88%91%e4%bf%9d%e6%8a%a4%e5%88%b0%e6%9c%89%e6%95%88%e5%88%a9%e7%94%a8%e2%80%8a-%e4%ba%a6%e6%ad%a3%e4%ba%a6%e9%82%aa/">在这里看到</a>更多相关工具。</p><p>25、<a href="https://www.youtube.com/webcam">youtube</a> —— 无需任何复杂的设置即可通过互联网进行直播。活动家做直播的优秀选项。</p><p>26、<a href="https://remotedesktop.google.com/">remotedesktop.google</a> —— 访问其他计算机或允许其他人通过互联网远程访问您的计算机。</p><p>27、<a href="http://www.homestyler.com/">homestyler</a> —— 从头开始设计或以<strong>3D</strong>形式对房屋进行<strong>重新建模</strong>。</p><p>28、<a href="http://www.pdfescape.com/pdf/open/preload.asp">pdfescape</a> —— 使您无需Acrobat即可在浏览器中<strong>快速编辑PDF</strong>。</p><p>29、<a href="https://www.draw.io/">draw</a> —— 在浏览器中创建图表、线框和流程图。对于写调查报告来说会很有用。</p><p>30、<a href="https://web.skype.com/">web.skype</a> —— 使用<strong>Skype在浏览器中</strong>进行语音和视频通话。</p><p>31、<a href="http://www.onlineocr.net/">onlineocr</a> —— 快速识别扫描的<strong>PDF</strong>中的文本。将扫描的<strong>PDF</strong>转换成<strong>WORD</strong>。</p><p>32、<a href="https://www.wetransfer.com/">wetransfer</a> —— 在线共享真正的<strong>大文件</strong>。</p><p>33、<a href="https://file.pizza/">file</a> —— 通过<strong>WebRTC</strong>进行对等文件传输，无需任何中间人。</p><p>34、<a href="https://onedoes.github.io/snapdrop/">snapdrop</a> —— 有点像 <strong>Apple AirDrop</strong>，但适用于<strong>web</strong>。直接在同一网络中的设备之间共享文件，而<strong>无需先将它们上传到任何服务器</strong>。</p><p>35、<a href="http://hundredzeros.com/">hundredzeros</a> —— 该网站可让您下载<strong>免费的Kindle图书</strong>。</p><p>36、<a href="https://app.grammarly.com/">app.grammarly</a> —— 检查您的写作是否存在拼写和语法错误。</p><p>37、<a href="http://www.noteflight.com/">noteflight</a> —— 打印乐谱，在线编写自己的音乐（<a href="https://www.labnol.org/internet/compose-music-notations-online/9457/">查看</a>）</p><p>38、<a href="https://translate.google.com/#">translate.google</a> —— <strong>翻译</strong>网页、<strong>PDF</strong>和<strong>Office</strong>文档。</p><p>39、<a href="http://kleki.com/">kleki</a> —— 使用各种<strong>画笔</strong>创建绘画和素描。</p><p>40、<a href="https://www.similarsites.com/">similarsites</a> —— 发现与您喜欢的网站相似的新网站。</p><p>41、<a href="https://bubbl.us/">bubbl</a> —— 创建<strong>思维导图</strong>，在浏览器中使用，对调查研究工作来说很重要。</p><p>42、<a href="https://color.adobe.com/">color.adobe</a> —— 获得色彩创意，还可以从照片中提取色彩。</p><p>43、<a href="https://canva.com/">canva</a> —— 使用现成的模板设计制作精美的图形、演示文稿、简历等。</p><p>44、<a href="https://lmgtfy.com/">lmgtfy</a> —— <strong>多个搜索引擎</strong>同时挖掘，扩大您的信息搜集范围。</p><p>45、<a href="https://beta.midomi.com/">midomi</a> —— 当您需要查找歌曲名称时。</p><p>46、<a href="https://myactivity.google.com/myactivity">history.google</a> —— 查看您过去所有的<strong>Google搜索</strong>，以及最重要的<strong>Google URLs</strong>。然后<strong>删除所有</strong>。</p><p>47、<a href="https://faxzero.com/">faxzero</a> —— <strong>免费</strong>发送在线传真。</p><p>48、<a href="http://tinychat.com/">tinychat</a> —— 在几秒钟内设置您<strong>自己的私人聊天室</strong>。</p><p>49、<a href="https://www.privnote.com/">privnote</a> —— 创建文本注释，这些文本注释在阅读后会<strong>自毁</strong>。</p><p>50、<a href="https://domains.google.com/">domains.google</a> —— 快速搜索域名。</p><p>51、<a href="https://squoosh.app/">squoosh</a> —— 快速压缩图像。该网站也<strong>可以离线工作</strong>。</p><p>52、<a href="https://downforeveryoneorjustme.com/">downforeveryoneorjustme</a> —— 查找您喜欢的网站是否离线？</p><p>53、<a href="https://gtmetrix.com/">gtmetrix</a> —— 在线衡量站点性能的完美工具。</p><p>54、<a href="https://builtwith.com/">builtwith</a> —— 查找网络托管公司、电子邮件提供商以及有关网站的所有其他信息。</p><p>55、<a href="https://www.urbandictionary.com/">urbandictionary</a> —— 查找语和非正式用语的定义。</p><p>56、<a href="https://www.seatguru.com/">seatguru</a> —— 帮您选择下一个航班的座位。</p><p>57、<a href="http://www.flightstats.com/">flightstats</a> —— 跟踪全球机场的航班状态。</p><p>58、<a href="http://mymaps.google.com/">mymaps.google</a> —— 创建具有涂鸦、大头针和各种<strong>自定义</strong>形状的<strong>Google地图</strong>。</p><p>59、<a href="https://snopes.com/">snopes</a> —— 这是个<strong>事实核查服务</strong>，也可以查找您收到的电子邮件究竟是真实的还是其他骗局。</p><p>60、<a href="http://www.typingweb.com/tutor/">typingweb</a> —— 通过这些练习来提升您的打字技巧。</p><p>61、<a href="https://todo.microsoft.com/">todo.microsoft</a> —— 一个漂亮的待办事项应用程序和任务管理器。</p><p>62、<a href="https://talltweets.com/">talltweets</a> —— 把谷歌幻灯片变成<strong>GIF</strong>动画演示文稿。</p><p>63、<a href="https://ifttt.com/wtf">ifttt</a> —— 在您的所有在线帐户之间建立联系。</p><p>64、<a href="https://namechk.com/">namechk</a> —— 在数百个社交网络和域名中搜索所需的用户名。</p><ul><li><strong>跨站追踪的方法</strong>:</li><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e6%9e%84%e5%bb%ba%e8%87%aa%e5%ae%9a%e4%b9%89%e7%9a%84%e7%94%a8%e6%88%b7%e5%90%8d%e4%be%a6%e6%9f%a5%e5%b7%a5%e5%85%b7%ef%bc%9a%e5%bc%80%e6%ba%90%e8%b0%83%e6%9f%a5%e6%8a%80%e6%9c%af/">如何构建自定义的用户名侦查工具：开源调查技术</a>》</li><li>《<a href="https://www.iyouport.org/%e5%b0%bd%e5%8f%af%e8%83%bd%e5%a4%9a%e5%9c%b0%e4%ba%86%e8%a7%a3%e4%bd%a0%e7%9a%84%e4%be%a6%e6%9f%a5%e7%9b%ae%e6%a0%87%ef%bc%8c%e5%b9%b6%e4%b8%8d%e8%ae%a9%e5%af%b9%e6%96%b9%e5%8f%91%e8%a7%89%e7%9a%84/">尽可能多地了解你的侦查目标，并不让对方发觉的方法</a>》</li><li>演示《<a href="https://www.iyouport.org/%e8%bf%bd%e8%b8%aa%e6%94%bf%e5%ba%9c%e5%ae%a3%e4%bc%a0%e6%88%98%e7%9a%84%e5%86%85%e5%b9%95%ef%bc%9a%e8%b7%a8%e5%b9%b3%e5%8f%b0%e7%bd%91%e7%bb%9c%e5%88%86%e6%9e%90%e7%9a%84%e6%95%b0%e5%ad%97%e5%8f%96/">追踪政府宣传战的内幕：跨平台网络分析的数字取证案例</a>》</li></ul><p>65、<a href="https://gist.github.com/">gist.github</a> —— 创建<strong>匿名和秘密文本注释</strong>，及其他。您可以证明那个东西属于您。在前面的链接中看到具体实例。</p><p>66、<a href="https://flipanim.com/">flipanim</a> —— 创建<strong>翻页动画</strong>，包括洋葱皮工具，您在绘制下一帧时可以看到前一帧。</p><p>67、<a href="https://www.powtoon.com/">powtoon</a> —— 用自己的画外音制作引人入胜的<strong>视频和演示文稿</strong>。</p><ul><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%b0%86%e6%82%a8%e7%9a%84google%e5%b9%bb%e7%81%af%e7%89%87%e6%bc%94%e7%a4%ba%e6%96%87%e7%a8%bf%e5%8f%98%e6%88%90%e8%a7%86%e9%a2%91%e5%92%8cgif%ef%bc%9f/">如何将您的Google幻灯片演示文稿变成视频和GIF？</a>》</li></ul><p>68、<a href="https://clyp.it/">clyp</a> —— 录制自己的声音或上传音频文件而<strong>无需</strong>创建任何帐户。</p><p>69、<a href="https://carrd.co/">carrd</a> —— 建立响应式网站，在每个屏幕上看起来都不错。</p><p>70、<a href="https://spark.adobe.com/home/">spark.adobe</a> —— 通过<strong>语音解说</strong>进行令人惊叹的视频演示，让所有人都喜欢你。</p><p>71、<a href="https://anchor.fm/">anchor</a> —— 录制可以在<strong>iTunes</strong>上分发的<strong>播客</strong>的最简单方法，而无需付费托管。</p><p>72、<a href="https://www.duolingo.com/">duolingo</a> —— 学习说汉语、法语、西班牙语或您选择的任何其他语言。</p><p>73、<a href="https://webmakerapp.com/app/">webmakerapp</a> —— 一个<strong>可离线使用</strong>的平台，用于以 <strong>HTML</strong>、<strong>CSS</strong> 和 <strong>JavaScript</strong> 构建<strong>Web</strong>项目。</p><p>74、<a href="https://www.pixton.com/">pixton</a> —— 用自己的角色创建自己的漫画，可以采取任何姿势。</p><p>75、<a href="https://designer.gravit.io/">gravit</a> —— 一个功能强大的矢量绘图工具，可在任何地方使用。</p><p>76、<a href="https://vectr.com/new">vectr</a> —— 创建矢量图并将其导出为<strong>SVG</strong>或<strong>PNG</strong>文件。</p><p>77、<a href="https://digitalinspiration.com/bots">twitterbots</a> —— 创建您自己的<strong>Twitter机器人</strong>，该机器人可以自动回复，<strong>DM</strong>，关注他人等等。</p><ul><li>不要错过《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%88%86%e8%be%a8%ef%bc%9a%e6%9c%ba%e5%99%a8%e4%ba%ba%e3%80%81%e5%83%b5%e5%b0%b8%e7%bd%91%e7%bb%9c%e5%92%8c-trolls/">如何分辨:机器人、僵尸网络和 trolls</a>》</li></ul><p>78、<a href="https://my.headspace.com/">headspace</a> —— 学习冥想艺术，减轻压力、集中精力，帮助更好的睡眠质量。</p><p>79、<a href="https://forms.studio/">forms</a> —— 通过文件上传表单接收<strong>Google</strong>云端硬盘中任何人传送的文件。</p><p>80、<a href="https://www.class-central.com/">class-central</a> —— 全球大学提供的<strong>免费在线课程目录</strong>。</p><p>81、<a href="https://artsandculture.google.com/partner">googleartproject</a> —— 探索来自世界各地的博物馆、著名绘画和艺术珍品。</p><p>82、<a href="https://www.instructables.com/">instructables</a> —— 有关如何构建所有内容的分步指南。<strong>几乎任何东西</strong>，比如<strong>3D</strong>打印<strong>USB</strong>电源、可穿戴技术钱包、钢笔、敢死队服装…… 喜欢动手的人会注意这样的网站。</p><p>83、<a href="https://infogram.com/">flowgram</a> —— 制作数据驱动的图形和图表。</p><p>84、<a href="https://marvelapp.com/">marvelapp</a> —— 创建<strong>交互式线框</strong>和<strong>产品模型</strong>。写报告很好用。</p><p>85、<a href="https://slide.ly/promo">slide</a> —— 为 Instagram、Facebook 和 YouTube 预告片制作营销视频和品牌故事。</p><p>86、<a href="https://photos.icons8.com/creator">photos.icons8</a> —— 使用<strong>自定义</strong>背景、模型和面部表情，以高分辨率制作自己的照片。</p><p>87、<a href="https://gohighbrow.com/">gohighbrow</a> —— 参加有关各种主题的<strong>小规模课程</strong>，每次都会通过电子邮件发送章节。</p><p>88、<a href="https://htmlmail.pro/">htmlmail</a> —— 发送带有<strong>Gmail</strong>邮件合并的富文本电子邮件。</p><p>89、<a href="https://thewirecutter.com/">wirecutter</a> —— 无论您需要吸尘器还是<strong>SD</strong>卡，这都是互联网上最好的产品推荐网站。</p><p>90、<a href="https://camelcamelcamel.com/">camelcamelcamel</a> —— 创建亚马逊价格观察，并在价格下降时获得电子邮件提醒。剁手要有节制哦！这是为了环境生态的大众利益，见《<a href="https://www.iyouport.org/%e8%87%b4%e5%91%bd%e7%9a%84%e5%89%81%e6%89%8b/">致命的剁手</a>》</p><p>91、<a href="https://mockaroo.com/">mockaroo</a> —— 下载模拟数据以填充<strong>Excel电子表格</strong>中的行。</p><p>92、<a href="http://asciiflow.com/">asciiflow</a> —— 这是一个 <strong>WYSIWYG</strong> 编辑器以绘制 <strong>ASCII</strong> 图，您可以将其嵌入电子邮件和推文中。</p><p>93、<a href="https://buffer.com/">buffer</a> —— 在 <strong>Twitter</strong>、<strong>Instagram</strong>、<strong>LinkedIn</strong>、和 <strong>Facebook</strong> 上发布和安排更新的简便方法。</p><p>94、<a href="https://www.10minutemail.com/">10minutemail</a> —— 创建一次性电子邮件地址，用于放入注册表单。在下面看到更多介绍:</p><ul><li><p><strong>关于如何使用安全的一次性电子邮件账户</strong>:</p><ul><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%bb%ba%e7%ab%8b%e4%b8%80%e4%b8%aa%e5%8c%bf%e5%90%8d-facebook-%e8%b4%a6%e6%88%b7%e4%bb%a5%e4%bf%9d%e6%8a%a4%e4%b8%aa%e4%ba%ba%e6%95%b0%e6%8d%ae%e7%9a%84%e7%a7%81%e5%af%86%e6%80%a7/">如何建立一个匿名社交媒体账户以保护个人数据的私密性？</a>》</li></ul></li><li><p><strong>私人电子邮件可能很危险</strong>:</p><ul><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e4%bb%85%e4%bb%85%e9%80%9a%e8%bf%87%e7%94%b5%e5%ad%90%e9%82%ae%e4%bb%b6%e6%8c%96%e5%88%b0%e4%bd%a0%e7%9a%84%e7%94%b5%e8%af%9d%e5%8f%b7%e7%a0%81%ef%bc%9a%e4%b8%80%e7%a7%8d%e6%96%b0/">如何仅仅通过电子邮件挖到你的电话号码：一种新的开源情报追踪方法</a>》</li><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%8f%aa%e7%94%a8%e7%94%b5%e5%ad%90%e9%82%ae%e4%bb%b6%e5%9c%b0%e5%9d%80%e8%bf%bd%e8%b8%aa%e5%88%b0-twitter-%e5%b8%90%e6%88%b7%ef%bc%9f/">如何只用电子邮件地址追踪到 Twitter 帐户？</a>》</li></ul></li></ul><p>95、<a href="https://ctrlq.org/maps/where/">whereami</a> —— 在<strong>Google</strong>地图上查找您当前位置的邮政地址。</p><p>96、<a href="https://www.sway.com/">sway</a> —— 创建并共享交互式报告，新闻通讯，演示文稿以及用于讲故事。</p><ul><li><strong>讲故事的技巧</strong>:<ul><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e8%ae%b2%e8%bf%b0%e6%95%85%e4%ba%8b%ef%bc%9a%e5%bc%80%e6%ba%90%e6%83%85%e6%8a%a5%e7%a0%94%e7%a9%b6%e5%88%9d%e5%ad%a6%e8%80%85%e7%9a%84%e6%8c%87%e5%8d%97/">如何讲述故事：开源情报研究初学者的指南</a>》</li><li>《<a href="https://www.iyouport.org/%e4%bb%8e%e6%95%85%e4%ba%8b%e5%bc%80%e5%a7%8b%ef%bc%9a%e8%b0%83%e6%9f%a5%e4%b8%8d%e6%98%af%e6%99%ae%e9%80%9a%e7%9a%84%e6%8a%a5%e9%81%93-%e5%85%ac%e6%b0%91%e8%b0%83%e6%9f%a5%e6%8c%87%e5%8d%97/">从故事开始：调查不是普通的报道 — 公民调查指南（3）</a>》</li><li>《<a href="https://www.iyouport.org/%e5%88%a9%e7%94%a8%e8%ae%b2%e8%bf%b0%e6%95%85%e4%ba%8b%e6%8e%a8%e5%8a%a8%e7%a4%be%e4%bc%9a%e5%8f%98%e9%9d%a9%e7%9a%84%e7%a7%98%e8%af%80%ef%bc%9a%e6%9b%b4%e5%a5%bd%e7%9a%84%e5%90%88%e4%bd%9c%e4%bc%99/">利用讲述故事推动社会变革的秘诀：更好的合作伙伴关系</a>》</li><li>示例《<a href="https://www.iyouport.org/%e4%ba%92%e8%81%94%e7%bd%91%e9%9c%b8%e4%b8%bb%e7%9a%84%e6%97%b6%e9%97%b4%e7%ba%bf/">互联网霸主的时间线 — — 他们将互联网视为间谍、破坏和战争的主场</a>》</li></ul></li></ul><p>97、<a href="https://www.apify.com/">apify</a> —— 完美的<strong>网络抓取</strong>工具，可让您从几乎任何网站提取数据。</p><ul><li><strong>信息抓取技巧</strong>:<ul><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e5%bf%ab%e9%80%9f%e4%bb%8e%e5%a4%a7%e9%83%a8%e5%88%86%e7%a4%be%e4%ba%a4%e7%bd%91%e7%bb%9c%e4%b8%8a%e6%8a%93%e5%8f%96%e8%a7%86%e9%a2%91%ef%bc%9f%e6%b7%b1%e5%ba%a6%e8%b0%83%e6%9f%a5/">如何快速从大部分社交网络上抓取视频？深度调查的必备基础工具</a>》</li><li>《<a href="https://www.iyouport.org/%e6%83%85%e6%84%9f%e5%88%86%e6%9e%90%ef%bc%9a%e5%a6%82%e4%bd%95%e5%9c%a8%e7%a4%be%e4%ba%a4%e7%bd%91%e7%bb%9c%e4%b8%8a%e6%8a%93%e5%8f%96%e5%b9%b6%e5%88%86%e6%9e%90%e5%a4%a7%e4%bc%97%e5%af%b9%e6%9f%90/">情感分析：如何在社交网络上抓取并分析大众对某些话题的情绪？</a>》</li><li>《<a href="https://www.iyouport.org/%e5%a6%82%e4%bd%95%e6%8a%93%e5%8f%96%e4%ba%a4%e4%ba%92%e5%bc%8f%e5%9c%b0%e7%90%86%e7%a9%ba%e9%97%b4%e6%95%b0%e6%8d%ae%ef%bc%9f-osint/">如何抓取交互式地理空间数据？</a>》</li><li>《<a href="https://www.iyouport.org/%e5%b0%bd%e5%8f%af%e8%83%bd%e5%a4%9a%e5%9c%b0%e4%ba%86%e8%a7%a3%e4%bd%a0%e7%9a%84%e4%be%a6%e6%9f%a5%e7%9b%ae%e6%a0%87%ef%bc%8c%e5%b9%b6%e4%b8%8d%e8%ae%a9%e5%af%b9%e6%96%b9%e5%8f%91%e8%a7%89%e7%9a%84/">尽可能多地了解你的侦查目标，并不让对方发觉的方法</a>》</li><li>《<a href="https://www.iyouport.org/%e4%bd%a0%e8%83%bd%e4%bb%8etiktok%ef%bc%88%e6%8a%96%e9%9f%b3%ef%bc%89%e4%b8%ad%e6%8c%96%e6%8e%98%e5%88%b0%e5%93%aa%e4%ba%9b%e6%83%85%e6%8a%a5%e7%ba%bf%e7%b4%a2%ef%bc%9f/">你能从TikTok（抖音）中挖掘到哪些情报线索？</a>》</li><li>《<a href="https://www.iyouport.org/%e4%bb%8e%e4%bf%a1%e6%81%af%e9%aa%8c%e8%af%81%e5%88%b0%e5%ae%89%e5%85%a8%e9%98%b2%e5%be%a1-%e6%97%a5%e5%b8%b8%e5%bf%85%e5%a4%87%e7%9a%84%e8%b0%83%e6%9f%a5%e5%b7%a5%e5%85%b7%e5%8c%85/">从信息验证到安全防御 — 日常必备的调查工具包</a>》</li></ul></li></ul><p>98、<a href="https://thunkable.com/#/">thunkable</a> —— 给**自己DIY应用程序！**通过拖动模块而不是编写代码来为 <strong>Android</strong> 和 <strong>iOS</strong> 构建自己的应用程序。</p><p>99、<a href="http://zerodollarmovies.com/">zerodollarmovies</a> —— 大量的<strong>免费电影</strong>。</p><p>100、<a href="https://www.upwork.com/">upwork</a> —— 找到自由职业者和领域专家来处理任何类型的项目。如果有您自己不会做的事，可以来这里寻求帮助。</p><p>以上就是全部内容了.</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 实用工具 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 实用 </tag>
+            
+            <tag> 网站 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>博客性能优化</title>
+      <link href="/DWriting.html"/>
+      <url>/DWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>自从博客建立以来速度就一直不怎么理想,所以我在昨天为博客优化了一下,现在访问速度大幅提升,本文详细记录了我的优化过程,以供参考.</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>我使用的是Hexo配合GitHub搭建的免费博客且一并部署到了Coding,本来想着部署到Coding可以加速陆内用户的访问速度,不过目前看来Coding并不怎么给力…(还是部署到Gitee更能加快陆内用户的访问啊,但Gitee好像要花钱想了想还是算了…</p><h2 id="Hexo文件压缩"><a href="#Hexo文件压缩" class="headerlink" title="Hexo文件压缩"></a>Hexo文件压缩</h2><p>这里我用的是Hexo-neat压缩插件因为配置简单,无需额外的命令,只需使用原本的部署三连就可以自动完成静态资源的压缩,具体操作如下:</p><ol><li><strong>在博客根目录下安装Hexo-neat</strong></li></ol>  <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install hexo-neat --save</span><br></pre></td></tr></table></figure><ol start="2"><li><strong>为站点配置文件添加相关配置</strong><br>以下是我自己的相关配置，直接添加到**_config.yml**的末尾就可以了,当然也可以按照自己的需求去自定义配置.</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># hexo-neat</span></span><br><span class="line"><span class="comment"># 博文压缩</span></span><br><span class="line">neat_enable: <span class="literal">true</span></span><br><span class="line"><span class="comment"># 压缩html</span></span><br><span class="line">neat_html:</span><br><span class="line">  <span class="built_in">enable</span>: <span class="literal">true</span></span><br><span class="line">  exclude:</span><br><span class="line"><span class="comment"># 压缩css  </span></span><br><span class="line">neat_css:</span><br><span class="line">  <span class="built_in">enable</span>: <span class="literal">true</span></span><br><span class="line">  exclude:</span><br><span class="line">    - <span class="string">&#x27;**/*.min.css&#x27;</span></span><br><span class="line"><span class="comment"># 压缩js</span></span><br><span class="line">neat_js:</span><br><span class="line">  <span class="built_in">enable</span>: <span class="literal">true</span></span><br><span class="line">  mangle: <span class="literal">true</span></span><br><span class="line">  output:</span><br><span class="line">  compress:</span><br><span class="line">  exclude:</span><br><span class="line">    - <span class="string">&#x27;**/*.min.js&#x27;</span></span><br></pre></td></tr></table></figure><p>这里附上此插件的Github项目地址: <a href="https://github.com/rozbo/hexo-neat">Hexo-neat</a></p><h2 id="图片优化"><a href="#图片优化" class="headerlink" title="图片优化"></a>图片优化</h2><p><strong>使用PS优化博客图片</strong><br>这里我先是缩小了图像尺寸到最适合博客主题的程度,然后再使用了PS自带的<strong>存储为Web所用格式</strong>压缩了图片的大小,具体操作如下:<br><strong>缩小图像尺寸</strong></p><ol><li><p>用PS打开要优化的图像</p></li><li><p>点击左上方图像按钮</p></li><li><p>点击图像大小 (在这里就可以调整图像的尺寸了,修改完点击确定即可)<br><strong>压缩图片大小</strong></p></li><li><p>点击左上角文件按钮</p></li><li><p>点击导出</p></li><li><p>选择存储为Web所用格式(右上方可以设置优化的程度,修改完点击存储即可)<br><strong>使用免费CDN:JsDelivr+Github</strong><br>优化完图片当然还是需要一个图床来加速图片的显示,这里我使用的是JsDelivr+Github的方式,具体操作如下:</p></li><li><p>新建Github仓库</p></li><li><p>点击 Clone or download,复制仓库地址</p></li><li><p>在本地随便一个文件目录下右键 Git Bash Here,执行以下命令:</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> 复制的仓库地址</span><br></pre></td></tr></table></figure></li><li><p>复制需要上传的资源到本地的Github仓库,在本地Github仓库目录下右键 Git Bash Here,执行以下命令:<br>  注意:JsDelivr不支持加载超过20M的资源.</p></li></ol>  <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git status                    //查看状态</span><br><span class="line">git add .                     //添加所有文件到暂存区</span><br><span class="line">git commit -m <span class="string">&#x27;第一次提交&#x27;</span>     //把文件提交到仓库</span><br><span class="line">git push                      //推送至远程仓库</span><br></pre></td></tr></table></figure><ol start="5"><li>到Github仓库里点击release发布仓库</li><li>自定义发布版本号</li><li>通过JsDelivr引用资源,使用方法:<a href="https://cdn.jsdelivr.net/gh/%E4%BD%A0%E7%9A%84%E7%94%A8%E6%88%B7%E5%90%8D/%E4%BD%A0%E7%9A%84%E4%BB%93%E5%BA%93%E5%90%8D@%E5%8F%91%E5%B8%83%E7%9A%84%E7%89%88%E6%9C%AC%E5%8F%B7/%E6%96%87%E4%BB%B6%E5%90%8D">https://cdn.jsdelivr.net/gh/你的用户名/你的仓库名@发布的版本号/文件名</a><br>例子:&#x2F;images&#x2F;cdn&#x2F;Shengcv&#x2F;<a href="mailto:&#83;&#x68;&#x65;&#x6e;&#103;&#x63;&#x76;&#x43;&#68;&#78;&#x40;&#x31;&#46;&#x30;">ShengcvCDN@1.0</a>&#x2F;concept.jpg</li></ol><p>注意:版本号不是必需的,是为了区分新旧资源,如果不使用版本号,将会直接引用最新资源,除此之外还可以使用某个范围内的版本,查看所有资源等,具体使用方法如下:</p><blockquote><p>&#x2F;&#x2F;加载任何GitHub版本，提交或分支<br>&#x2F;&#x2F;注意：我们建议对支持npm的项目使用npm<br><a href="https://cdn.jsdelivr.net/gh/user/repo@version/file">https://cdn.jsdelivr.net/gh/user/repo@version/file</a><br>&#x2F;&#x2F;加载jQuery v3.2.1<br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery@3.2.1/dist/jquery.min.js">https://cdn.jsdelivr.net/gh/jquery/jquery@3.2.1/dist/jquery.min.js</a><br>&#x2F;&#x2F;使用版本范围而不是特定版本<br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery@3.2/dist/jquery.min.js">https://cdn.jsdelivr.net/gh/jquery/jquery@3.2/dist/jquery.min.js</a><br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery@3/dist/jquery.min.js">https://cdn.jsdelivr.net/gh/jquery/jquery@3/dist/jquery.min.js</a><br>&#x2F;&#x2F;完全省略该版本以获取最新版本<br>&#x2F;&#x2F;您不应该在生产中使用它<br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery/dist/jquery.min.js">https://cdn.jsdelivr.net/gh/jquery/jquery/dist/jquery.min.js</a><br>&#x2F;&#x2F;将“ .min”添加到任何JS &#x2F; CSS文件以获取缩小版本<br>&#x2F;&#x2F;如果不存在，我们会为您生成<br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery@3.2.1/src/core.min.js">https://cdn.jsdelivr.net/gh/jquery/jquery@3.2.1/src/core.min.js</a><br>&#x2F;&#x2F;在末尾添加&#x2F;以获取目录列表<br><a href="https://cdn.jsdelivr.net/gh/jquery/jquery/">https://cdn.jsdelivr.net/gh/jquery/jquery/</a></p></blockquote><p>这里附上Jsdelivr的官方网站:<a href="https://www.jsdelivr.com/">Jsdelivr</a></p><p>注意:我这里只是使用这种方式来加速首页的文章头图.<br>推荐使用以下图床来加速文章里的图片:</p><ul><li><a href="https://p.sda1.dev/">p.sda1.dev</a></li><li><a href="https://sm.ms/">SM.MS</a></li><li><a href="https://i.speed.moe/">i.speed.moe</a></li></ul><h2 id="优化成果"><a href="#优化成果" class="headerlink" title="优化成果"></a>优化成果</h2><p><strong>网站性能测试地址:</strong></p><ul><li><a href="https://gtmetrix.com/">GTmetrix</a></li><li><a href="https://developers.google.com/speed/pagespeed/insights/">PageSpeed Insights</a></li></ul><p><strong>本网站测试得分:</strong></p><p><strong>优化前</strong></p><p><img src="https://p.sda1.dev/0/c923ba82aa4974c46303b4b8a1aa5bf8/D4.jpg" alt="优化前" title="优化前"></p><p><strong>优化后</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/D/D1.jpg" alt="优化后" title="优化后"></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/D/D2.jpg" alt="优化后" title="优化后"></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/D/D3.jpg" alt="优化后" title="优化后"></p><p>可以看到优化效果还是很明显哒~</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 博客 </tag>
+            
+            <tag> Hexo </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>暗影精灵5GPU超频测试</title>
+      <link href="/CWriting.html"/>
+      <url>/CWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>前不久看了看有关超频的视频,所以今天我又来折腾这台笔记本啦.</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>依然使用了额外的散热器作为辅助…<br>我这里使用了微星的<strong>Afterburner</strong>作为主要的GPU超频软件因为:<em>操作简单</em><br>超频后用到的测试软件为<strong>3DMark</strong></p><h3 id="超频参数"><a href="#超频参数" class="headerlink" title="超频参数"></a>超频参数</h3><p><strong>图片都是经过PS高压后的结果凑活看吧…</strong></p><p>试了好几次最终稳定在这个数值:</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/Afterburner.jpg" alt="超频参数" title="超频参数"></p><p><strong>如何调整最大值:<strong>每次增加</strong>50MHz</strong>应用后没有出现黑屏或花屏等现象就在增加50MHz以此类推,出现黑屏或花屏后<strong>关机重启</strong>再减少50MHz就可以知道这个显卡大概最大的调整参数了.<br><strong>注意:<strong>以上方法调整后的参数只是最大值而并非稳定值,调整稳定值就需要用</strong>3DMark</strong>进行压力测试来调整参数了.<br><strong>如何调整稳定值:<strong>超频后进行压力测试若出现黑屏或花屏等现象就按</strong>ESC</strong>键结束测试,并减少50MHz在进行测试,重复多次直到不会出现异常现象就表示已经处于稳定值并耐心等待测试结果出来吧~</p><h2 id="超频前测试结果"><a href="#超频前测试结果" class="headerlink" title="超频前测试结果"></a>超频前测试结果</h2><p><strong>基准测试</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C1.jpg" alt="基准测试" title="基准测试"></p><p><strong>压力测试</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C2.jpg" alt="压力测试" title="压力测试"></p><p><strong>比较</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C5.jpg" alt="比较" title="比较"></p><h2 id="超频后测试结果"><a href="#超频后测试结果" class="headerlink" title="超频后测试结果"></a>超频后测试结果</h2><p><strong>基准测试</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C3.jpg" alt="基准测试" title="基准测试"></p><p><strong>压力测试</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C4.jpg" alt="压力测试" title="压力测试"></p><p><strong>比较</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/C/C6.jpg" alt="比较" title="比较"></p><h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>可以看到提升还是挺大的,显卡温度最高66°暗影5压显卡压的倒是很稳…<br>对于CPU超频…还是算了吧,压不住压不住.webp</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 电脑 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>雷柏V500Pro改装记</title>
+      <link href="/BWriting.html"/>
+      <url>/BWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>入手的第一把机械键盘,因为雷柏自研的红轴手感太软了我不喜欢所以就换了一下轴.本文记录了我的初次改装过程以及遇到的坑,希望通过本文可以让想要改装键盘又是萌新的人达到快速上手的目的.</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>我所选用的轴体是佳达隆的茶轴和青轴,因为国产佳达隆轴的口碑还不错又便宜所以就选择它了233333</p><h3 id="键盘素质"><a href="#键盘素质" class="headerlink" title="键盘素质"></a>键盘素质</h3><p>我买的是104键混光红轴的版本,悬浮式设计,防水防尘,全键无冲,就整体上来说还是可以的<del>适合新人入手</del>自带的灯是贴片单色灯.</p><h3 id="事先准备"><a href="#事先准备" class="headerlink" title="事先准备"></a>事先准备</h3><ul><li>物料<ul><li>佳达隆轴体,茶轴:80个,青轴10个</li></ul></li><li>工具<ul><li>安立信35W内热式电烙铁</li><li>随便买的烙铁架</li><li>黄花30W电热两用吸锡器</li><li>黄花无铅锡丝</li><li>拔轴器</li><li>拔键器</li><li>十字螺丝刀</li><li>松香</li><li>耐高温海绵</li></ul></li></ul><p>以上工具因为我还是学生资金有限,所以按照能省则省的原则全部都是最便宜的(<del>钱够的话还是上好一点的工具吧</del></p><h2 id="正式开工"><a href="#正式开工" class="headerlink" title="正式开工"></a>正式开工</h2><h3 id="拆键帽"><a href="#拆键帽" class="headerlink" title="拆键帽"></a>拆键帽</h3><p>拿起拔键器使劲拔吧~</p><h3 id="拆PCB板"><a href="#拆PCB板" class="headerlink" title="拆PCB板"></a>拆PCB板</h3><p>先用十字螺丝刀把键盘上所有的螺丝拆下来<br>注意!如果你也是雷柏V500Pro的话,这个雷柏V500Pro最坑的地方就在于它居然还在右上角隐藏了一颗螺丝!!!当时我拆的时候不知道,还以为是某个地方卡住了才一直打不开,然后就一直大力出奇迹…嗯,很顺利的打开了呢(<del>钢板弯了,螺丝断了,明显的暴力破拆痕迹</del>难受…</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/11b.jpg" alt="暴力破拆" title="暴力破拆"></p><p>打开了键盘之后就是准备吸焊点了,这里要用到的工具是锡丝和吸锡器(<em>锡丝最好买无铅的毕竟<strong>铅有毒</strong>嘛~</em><br>吸锡器的话我买的是电热型的,电热型的嘛说白了就是和电烙铁一样头发热,方便融化焊点上的锡之后直接吸,省的电烙铁和吸锡器换来换去的麻烦.<br>当然还有非电热型的吸锡器,不过我还是推荐电热型的,<strong>因为方便</strong><br>接下来就开始吸焊点!<br><strong>遇到的坑</strong><br>新手注意!吸锡器不能吸完一个点之后瞬间按下来准备吸第二个,这样子做非常容易不对应该是100%会堵住吸锡器后面的口,就会导致你按不动和完全失去吸锡的功能(嗯,憨憨的我堵了两回,难受)就像这样子…</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/17b.jpg" alt="堵口" title="堵口"></p><p>堵住后不要慌还是有救的,拿电烙铁的头捅进这个图中的小口里融化锡然后在倒出来(注意此时吸锡器要保持加热状态)之后在装上吸桶反复拉动几下,确保吸嘴里的锡全部清出来就OK啦~<br>正确使用吸锡器的做法是,最好每次吸完一个焊点以后等几秒,让锡冷却再反复拉动吸桶几次,让吸嘴里面的残锡清理出来,这样子做就不会造成堵口了.<br>如果遇到一次性没有吸干净焊点的情况那就加点新锡再吸,另外最好经常上着点松香,这样会吸的更方便.<br>掌握了正确的方法以后接着就注意好自己的节奏,慢慢来把所有的焊点都吸掉吧~<br><em>我这里吸焊点总共用了3个半小时</em><br><strong>全部吸完拆轴后</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/16b.jpg" alt="PCB板" title="PCB板"></p><p>我自己吸的还是挺干净的233333,拆轴就用拔轴器一个一个的拔下来吧~</p><h3 id="焊轴"><a href="#焊轴" class="headerlink" title="焊轴"></a>焊轴</h3><p>先考虑好哪些键位放哪些轴体,全部放上后…</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/13b.jpg" alt="焊轴" title="焊轴"></p><p>接着就翻过来开始焊轴,这里要用到的就是锡丝和电烙铁了.<br>电烙铁先预热在上点松香,一手拿锡丝一手拿电烙铁,锡丝放在焊盘上电烙铁就往锡丝上贴,多来点锡丝不要紧.<br>这里放一张我刚开始焊出来的一大一小的孪生兄弟233333</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/15b.jpg" alt="孪生兄弟" title="孪生兄弟"></p><p>我都不知道我是怎么焊出这个来的.jpg不过这种的肯定是不合格的,咱直接用烙铁头侧面放在这个已经凝固的焊点上,使它融化之后在调整几下,一个标准的焊点就诞生啦~<br>之后就是按照自己的节奏,把所有的轴都焊上吧~最好是按照<strong>四角到四边到中心</strong>的顺序焊接.<br>注意:烙铁头最好经常上着点松香.<br>如果烙铁头脏了的话就往耐高温海绵上蹭一蹭(耐高温海绵使用前需要先喷点水)<br><em>我这里焊轴总共用了3个小时20分钟</em><br>附上我焊的焊点,我觉得我焊的还是挺好看的233333</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/12b.jpg" alt="焊点" title="焊点"></p><p><strong>遇到的坑</strong><br>我这个电烙铁也真是太菜了,还没焊完一半的轴呢它的烙铁头的黑漆就开始掉了,佛了.</p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/B/14b.jpg" alt="烙铁头" title="烙铁头"></p><p>不过它黑漆掉了之后我反而觉得更好焊了…(谜之原因</p><h3 id="测试加组装"><a href="#测试加组装" class="headerlink" title="测试加组装"></a>测试加组装</h3><p>全部焊好以后第一步就是先插电脑测试一下有没有问题,这里附上zFrontier的键盘测试页面: <a href="https://www.zfrontier.com/lab/keyboardTester">zFrontier</a><br>这里我的键盘测试所有按键均正常,看来改装还是很成功的.<br>全部测试完毕没问题后就开始组装起来吧~</p><h2 id="大功告成"><a href="#大功告成" class="headerlink" title="大功告成"></a>大功告成</h2><p>至此键盘的改装已经全部完成,让我小有遗憾的就是因为那个螺丝而导致的暴力拆解的痕迹…不过日常使用还是不要紧哒~<br>这篇文章就是用这改装完的键盘打出来的,佳达隆轴的体验还是很棒的!喜欢!!</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 键盘 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>暗影精灵5CPU降压测试</title>
+      <link href="/AWriting.html"/>
+      <url>/AWriting.html</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>暗影精灵5的散热网上也是吐槽很久了,昨天用AIDA64烤机了一下发现温度也是实在的高,所以正好今天有时间就给CPU降了一下压,本文做一些简单的记录.</p><hr><span id="more"></span><h2 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h2><p>先提前说明一下:降压前后的烤机都用了额外的散热器叫<strong>IETS风压式散热器</strong><del>(某宝)</del>我也主要是看中了它的防尘和风力大降温效果好的原因才买的 (<em>不过这噪音也是真的大</em>)<br>我这里给CPU降压使用的软件为:<strong>ThrottleStop</strong> 降了<strong>0.125V</strong><br>烤机软件为<strong>AIDA64</strong>,模式为单勾:<strong>Stress FPU</strong><br><strong>均为10分钟烤机测试</strong></p><h3 id="笔记本配置"><a href="#笔记本配置" class="headerlink" title="笔记本配置"></a>笔记本配置</h3><hr><ul><li>CPU<ul><li>i5-9300H</li></ul></li><li>GPU<ul><li>GTX1660Ti</li></ul></li><li>固态硬盘<ul><li>海力士PC601容量512G</li></ul></li><li>机械硬盘<ul><li>希捷酷鱼容量1T(自己加的)</li></ul></li><li>内存<ul><li>海力士8G DDR4 2666Mhz</li><li>威刚8G DDR4 2666Mhz(自己加的)</li></ul></li></ul><hr><h2 id="降压前测试结果"><a href="#降压前测试结果" class="headerlink" title="降压前测试结果"></a>降压前测试结果</h2><p><strong>功率图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/0gonglvtu.jpg" alt="功率图" title="功率图"></p><p><strong>频率图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/0pinlvtu.jpg" alt="频率图" title="频率图"></p><p><strong>温度图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/0wendutu.jpg" alt="温度图" title="温度图"></p><p><strong>整体参数:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/0zhengticanshu.jpg" alt="整体参数" title="整体参数"></p><p>温度最高96°(嗯,真的是很烫手呢233333<br>功率一直维持在55W左右<br>频率波动也很明显</p><h2 id="降压后测试结果"><a href="#降压后测试结果" class="headerlink" title="降压后测试结果"></a>降压后测试结果</h2><p><strong>功率图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/1gonglvtu.jpg" alt="功率图" title="功率图"></p><p><strong>频率图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/1pinlvtu.jpg" alt="频率图" title="频率图"></p><p><strong>温度图:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/1wendutu.jpg" alt="温度图" title="温度图"></p><p><strong>整体参数:</strong></p><p><img src="/images/cdn/Shengcv/ShengcvCDN@3.2/A/1zhengticanshu.jpg" alt="整体参数" title="整体参数"></p><p>温度最高82°(降温效果超级明显,直接降了14°<br>功率一直维持在45W左右<br>频率毫无波动</p><h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>暗影精灵5本身的散热瓶颈是导致CPU温度很高的原因之一(我这还是加了额外散热器的效果)<br>不过在游戏过程中(没降压前)GPU一直压的都是很稳的,能比CPU温度低10多度,这我也是很好奇.<br>说回降压:降压最大的好处还是降低温度,在降的合理的范围内,还可以让CPU最佳的发挥它的性能,效果还是很明显的.<br>关于坏处嘛:网上一堆说降压导致CPU缩缸的问题但目前好像一直没有明确的论据,我其实觉得和中奖也有点关系,总之随缘.</p><hr><p>好了关于CPU降压的事说到这里也就结束了,说起来这还是我博客的第一篇文章呢嘻嘻~</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾笔记 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 电脑 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+  
+  
+</search>

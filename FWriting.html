@@ -35,27 +35,30 @@
   <link rel="stylesheet" href="/lib/iconfont/iconfont.css">
   <link rel="stylesheet" href="/lib/fancybox/jquery.fancybox.min.css">
   
-  <link rel="stylesheet" href="/css/style.css?v=1795882435258">
+  <link rel="stylesheet" href="/css/style.css?v=1795970533514">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 
 <body class="mdui-drawer-body-left">
+  <a class="nexmoe-skip-link" href="#nexmoe-content">跳到正文</a>
   <div id="nexmoe-background">
     <div class="nexmoe-bg" style="background-image: url(/image/cover.jpg)"></div>
-    <div class="mdui-appbar mdui-shadow-0">
-      <div class="mdui-toolbar">
-        <a mdui-drawer="{target: '#drawer', swipe: true}" title="menu" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon nexmoefont icon-menu"></i></a>
-        <div class="mdui-toolbar-spacer"></div>
-        <!--<a href="javascript:;" class="mdui-btn mdui-btn-icon"><i class="mdui-icon material-icons">search</i></a>-->
-        <a href="/" title="御剑神树" class="mdui-btn mdui-btn-icon"><img src="/image/shengcvcs.jpg" alt="御剑神树"></a>
-       </div>
-    </div>
   </div>
-  <div id="nexmoe-header">
+  <div class="mdui-appbar mdui-shadow-0">
+    <div class="mdui-toolbar">
+      <a mdui-drawer="{target: '#drawer', swipe: true}" title="打开菜单" aria-label="打开菜单" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon nexmoefont icon-menu" aria-hidden="true"></i></a>
+      <div class="mdui-toolbar-spacer"></div>
+      <a href="/" title="御剑神树" aria-label="返回首页" class="mdui-btn mdui-btn-icon"><img src="/image/shengcvcs-avatar.png" alt=""></a>
+     </div>
+  </div>
+  <div id="nexmoe-drawer-scrim" class="nexmoe-drawer-scrim" hidden></div>
+  <nav id="nexmoe-header" aria-label="站点导航">
       <div class="nexmoe-drawer mdui-drawer" id="drawer">
+    <button type="button" id="nexmoe-drawer-close" class="nexmoe-drawer-close" mdui-drawer-close aria-label="关闭菜单"><span aria-hidden="true">×</span></button>
+    <div class="nexmoe-drawer-scroll">
     <div class="nexmoe-avatar mdui-ripple">
         <a href="/" title="御剑神树">
-            <img src="/image/shengcvcs.jpg" alt="御剑神树" alt="御剑神树">
+            <img src="/image/shengcvcs-avatar.png" alt="御剑神树的头像">
         </a>
     </div>
     <div class="nexmoe-count">
@@ -65,29 +68,29 @@
     </div>
     <div class="nexmoe-list mdui-list" mdui-collapse="{accordion: true}">
         
-        <a class="nexmoe-list-item mdui-list-item mdui-ripple" href="/" title="回到首页">
-            <i class="mdui-list-item-icon nexmoefont icon-home"></i>
+        <a class="nexmoe-list-item mdui-list-item" href="/" title="回到首页">
+            <i class="mdui-list-item-icon nexmoefont icon-home" aria-hidden="true"></i>
             <div class="mdui-list-item-content">
                 回到首页
             </div>
         </a>
         
-        <a class="nexmoe-list-item mdui-list-item mdui-ripple" href="/archive.html" title="文章归档">
-            <i class="mdui-list-item-icon nexmoefont icon-container"></i>
+        <a class="nexmoe-list-item mdui-list-item" href="/archive.html" title="文章归档">
+            <i class="mdui-list-item-icon nexmoefont icon-container" aria-hidden="true"></i>
             <div class="mdui-list-item-content">
                 文章归档
             </div>
         </a>
         
-        <a class="nexmoe-list-item mdui-list-item mdui-ripple" href="/about.html" title="关于博客">
-            <i class="mdui-list-item-icon nexmoefont icon-info-circle"></i>
+        <a class="nexmoe-list-item mdui-list-item" href="/about.html" title="关于博客">
+            <i class="mdui-list-item-icon nexmoefont icon-info-circle" aria-hidden="true"></i>
             <div class="mdui-list-item-content">
                 关于博客
             </div>
         </a>
         
-        <a class="nexmoe-list-item mdui-list-item mdui-ripple" href="/PY.html" title="我的朋友">
-            <i class="mdui-list-item-icon nexmoefont icon-unorderedlist"></i>
+        <a class="nexmoe-list-item mdui-list-item" href="/PY.html" title="我的朋友">
+            <i class="mdui-list-item-icon nexmoefont icon-unorderedlist" aria-hidden="true"></i>
             <div class="mdui-list-item-content">
                 我的朋友
             </div>
@@ -96,27 +99,31 @@
     </div>
     <aside id="nexmoe-sidebar">
   
-  <div class="nexmoe-widget-wrap">
-    <div class="nexmoe-widget nexmoe-search">
-        <form id="search_form" action_e="https://www.google.com/search?q=site:shengcv.github.io" onsubmit="return search();">
-            <label><input id="search_value" name="q" type="search" placeholder="搜索"></label>
-        </form>
-    </div>
+  <div class="nexmoe-search-wrap">
+    <form id="search_form" action="/search.xml" method="get" role="search" onsubmit="return false">
+        <label for="search_value" class="nexmoe-search-label">搜索文章</label>
+        <div class="nexmoe-search-box">
+            <input id="search_value" name="q" type="search" autocomplete="off" aria-label="搜索文章" aria-controls="search_results" aria-expanded="false">
+        </div>
+        <ul id="search_results" class="nexmoe-search-results" role="listbox" hidden></ul>
+    </form>
 </div>
+
   
   <div class="nexmoe-widget-wrap">
     <div class="nexmoe-widget nexmoe-social">
-        <a class="mdui-ripple" href="https://qm.qq.com/cgi-bin/qm/qr?k=oOVcwU1hwnUXo_tqDJICJ5Sy7rsP8c6W&noverify=0" target="_blank" mdui-tooltip="{content: 'QQ'}" style="color: rgb(249, 174, 8);background-color: rgba(249, 174, 8, .15);">
-            <i class="nexmoefont icon-QQ"></i>
-        </a><a class="mdui-ripple" href="https://space.bilibili.com/14888399" target="_blank" mdui-tooltip="{content: '哔哩哔哩'}" style="color: rgb(231, 106, 141);background-color: rgba(231, 106, 141, .15);">
-            <i class="nexmoefont icon-bilibili"></i>
-        </a><a class="mdui-ripple" href="https://t.me/ShengCV" target="_blank" mdui-tooltip="{content: 'Telegram'}" style="color: rgb(135, 206, 250);background-color: rgba(135, 206, 250, .15);">
-            <i class="nexmoefont icon-telegram"></i>
-        </a><a class="mdui-ripple" href="https://steamcommunity.com/id/ShengCV" target="_blank" mdui-tooltip="{content: 'Steam'}" style="color: rgb(70, 130, 180);background-color: rgba(70, 130, 180, .15);">
-            <i class="nexmoefont icon-steam"></i>
+        <a href="https://qm.qq.com/cgi-bin/qm/qr?k=oOVcwU1hwnUXo_tqDJICJ5Sy7rsP8c6W&noverify=0" target="_blank" rel="noopener noreferrer" data-tip="QQ" aria-label="QQ" style="--brand: rgb(249, 174, 8); --brand-soft: rgba(249, 174, 8, .15); color: rgb(249, 174, 8);">
+            <i class="nexmoefont icon-QQ" aria-hidden="true"></i>
+        </a><a href="https://space.bilibili.com/14888399" target="_blank" rel="noopener noreferrer" data-tip="哔哩哔哩" aria-label="哔哩哔哩" style="--brand: rgb(231, 106, 141); --brand-soft: rgba(231, 106, 141, .15); color: rgb(231, 106, 141);">
+            <i class="nexmoefont icon-bilibili" aria-hidden="true"></i>
+        </a><a href="https://t.me/ShengCV" target="_blank" rel="noopener noreferrer" data-tip="Telegram" aria-label="Telegram" style="--brand: rgb(135, 206, 250); --brand-soft: rgba(135, 206, 250, .15); color: rgb(135, 206, 250);">
+            <i class="nexmoefont icon-telegram" aria-hidden="true"></i>
+        </a><a href="https://steamcommunity.com/id/ShengCV" target="_blank" rel="noopener noreferrer" data-tip="Steam" aria-label="Steam" style="--brand: rgb(70, 130, 180); --brand-soft: rgba(70, 130, 180, .15); color: rgb(70, 130, 180);">
+            <i class="nexmoefont icon-steam" aria-hidden="true"></i>
         </a>
     </div>
 </div>
+
   
   
   <div class="nexmoe-widget-wrap">
@@ -168,26 +175,31 @@
   
   
   <div class="nexmoe-widget-wrap">
-    <div id="randomtagcloud" class="nexmoe-widget tagcloud nexmoe-rainbow">
-      <a href="/tags/ASMR/" style="font-size: 10px;">ASMR</a> <a href="/tags/Hexo/" style="font-size: 10px;">Hexo</a> <a href="/tags/%E4%B8%80%E5%8A%A0/" style="font-size: 10px;">一加</a> <a href="/tags/%E5%88%B7%E6%9C%BA/" style="font-size: 10px;">刷机</a> <a href="/tags/%E5%8A%A9%E7%9C%A0/" style="font-size: 10px;">助眠</a> <a href="/tags/%E5%8D%9A%E5%AE%A2/" style="font-size: 10px;">博客</a> <a href="/tags/%E5%A8%B1%E4%B9%90/" style="font-size: 10px;">娱乐</a> <a href="/tags/%E5%AE%9E%E7%94%A8/" style="font-size: 10px;">实用</a> <a href="/tags/%E7%83%B9%E9%A5%AA/" style="font-size: 10px;">烹饪</a> <a href="/tags/%E7%94%B5%E8%84%91/" style="font-size: 20px;">电脑</a> <a href="/tags/%E7%9F%A5%E5%88%B0/" style="font-size: 15px;">知到</a> <a href="/tags/%E7%A9%BA%E8%B0%83/" style="font-size: 10px;">空调</a> <a href="/tags/%E7%AD%94%E6%A1%88/" style="font-size: 15px;">答案</a> <a href="/tags/%E7%BD%91%E7%AB%99/" style="font-size: 10px;">网站</a> <a href="/tags/%E9%94%AE%E7%9B%98/" style="font-size: 10px;">键盘</a>
+    <div id="randomtagcloud" class="nexmoe-widget tagcloud">
+      <a href="/tags/%E7%94%B5%E8%84%91/" rel="tag">电脑</a><a href="/tags/%E7%AD%94%E6%A1%88/" rel="tag">答案</a><a href="/tags/%E7%9F%A5%E5%88%B0/" rel="tag">知到</a><a href="/tags/%E9%94%AE%E7%9B%98/" rel="tag">键盘</a><a href="/tags/%E5%8D%9A%E5%AE%A2/" rel="tag">博客</a><a href="/tags/Hexo/" rel="tag">Hexo</a><a href="/tags/%E5%AE%9E%E7%94%A8/" rel="tag">实用</a><a href="/tags/%E7%BD%91%E7%AB%99/" rel="tag">网站</a>
     </div>
-    
   </div>
+
 
   
 </aside>
-    <div class="nexmoe-copyright">
-        &copy; 2026 御剑神树
-        Powered by <a href="http://hexo.io/" target="_blank">Hexo</a>
-        & <a href="https://github.com/theme-nexmoe/hexo-theme-nexmoe" target="_blank">Nexmoe</a>
+    <div id="nexmoe-sidebar-footer">
+        <p>&copy; 2026 <a href="/">御剑神树</a> · Maker &amp; Developer</p>
+        <p class="nexmoe-sidebar-footer-links">
+            <a href="/">首页</a>
+            <a href="/archive.html">归档</a>
+            <a href="/about.html">关于</a>
+            <a href="/PY.html">朋友</a>
+        </p>
+        <p class="nexmoe-sidebar-footer-meta"><a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> + <a href="https://github.com/theme-nexmoe/hexo-theme-nexmoe" target="_blank" rel="noopener">Nexmoe</a></p>
+    </div>
     </div>
 </div><!-- .nexmoe-drawer -->
 
-
-  </div>
-  <div id="nexmoe-content">
+  </nav>
+  <main id="nexmoe-content">
     <div class="nexmoe-primary">
-        <div class="nexmoe-post">
+        <div class="nexmoe-post nexmoe-post--page">
   
       <div class="nexmoe-post-cover" style="padding-bottom: 46.68705402650357%;"> 
           <img data-src="/images/cdn/Shengcv/ShengcvCDN@3.1/F1.jpg" data-sizes="auto" alt="军事理论综合版" class="lazyload">
@@ -195,26 +207,30 @@
       </div>
   
   
-  <div class="nexmoe-post-meta nexmoe-rainbow" style="margin:10px 0!important;">
-    <a><i class="nexmoefont icon-calendar-fill"></i>2020年11月01日</a>
-    <a><i class="nexmoefont icon-areachart"></i>2k 字</a>
-    <a><i class="nexmoefont icon-time-circle-fill"></i>大概 8 分钟</a>
+  <div class="nexmoe-post-meta nexmoe-post-meta--page">
+    <span class="nexmoe-meta-item nexmoe-meta-item--date"><i class="nexmoefont icon-calendar-fill" aria-hidden="true"></i>2020年11月01日</span>
+    <span class="nexmoe-meta-item nexmoe-meta-item--words"><i class="nexmoefont icon-areachart" aria-hidden="true"></i>2k 字</span>
+    <span class="nexmoe-meta-item nexmoe-meta-item--time"><i class="nexmoefont icon-time-circle-fill" aria-hidden="true"></i>约 8 分钟</span>
+    <span class="nexmoe-meta-item nexmoe-meta-item--cat">生活随笔</span>
+    <span class="nexmoe-meta-item nexmoe-meta-item--tag">#答案</span><span class="nexmoe-meta-item nexmoe-meta-item--tag">#知到</span>
 </div>
 
-  <div class="nexmoe-post-right">
-    
-      <div class="nexmoe-fixed">
-        <div class="nexmoe-valign">
-            <div class="nexmoe-toc">
-                <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A7%81%E9%9D%A2%E8%AF%BE%E6%B5%8B%E9%AA%8C"><span class="toc-number">1.</span> <span class="toc-text">见面课测验</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-number">2.</span> <span class="toc-text">第一章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%8C%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-number">3.</span> <span class="toc-text">第二章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-number">4.</span> <span class="toc-text">第三章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%9B%9B%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-number">5.</span> <span class="toc-text">第四章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%94%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-number">6.</span> <span class="toc-text">第五章单元测试</span></a></li></ol>
-            </div>
-        </div>
-      </div>
-    
-  </div>
 
-  <article>
-    <p>本文整理了智慧树网2020年学习课程《军事理论综合版》的章节测试参考答案,希望能帮到有需要的人。</p>
+  <div class="nexmoe-post-body">
+    <div class="nexmoe-post-right">
+      
+        <div class="nexmoe-fixed">
+          <div class="nexmoe-valign">
+              <div class="nexmoe-toc">
+                  <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A7%81%E9%9D%A2%E8%AF%BE%E6%B5%8B%E9%AA%8C"><span class="toc-text">见面课测验</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-text">第一章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%8C%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-text">第二章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-text">第三章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%9B%9B%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-text">第四章单元测试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%94%E7%AB%A0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95"><span class="toc-text">第五章单元测试</span></a></li></ol>
+              </div>
+          </div>
+        </div>
+      
+    </div>
+
+    <article>
+      <p>本文整理了智慧树网2020年学习课程《军事理论综合版》的章节测试参考答案,希望能帮到有需要的人。</p>
 <hr>
 <span id="more"></span>
 <h2 id="见面课测验"><a href="#见面课测验" class="headerlink" title="见面课测验"></a>见面课测验</h2><p><strong>我国周边安全环境</strong><br>**1、**当前，中日钓鱼岛争问题的最深刻的本质是<br>答案：<strong>美国离间中日关系、遏止中国崛起的一个着力点</strong><br>**2、**中美冲突的本质是？<br>答案：<strong>地缘政治、经济利益的对抗</strong><br>**3、**美国全球战略重心向亚太地区转移：<br>答案：<strong>需一个较长时期才可能完成</strong><br>**4、**美国全球战略重心向亚太地区权转移的主要原因<br>答案：<strong>是美国经济发展的内在需求</strong><br>**5、**美国精英阶层对中、俄威胁的判断是<br>答案：<strong>中国是最主要、最长远的威胁；俄罗斯是最主要、最紧迫、最直接的威胁</strong></p>
@@ -225,7 +241,8 @@
 <h2 id="第四章单元测试"><a href="#第四章单元测试" class="headerlink" title="第四章单元测试"></a>第四章单元测试</h2><p>**1、**第二次世界大战，苏联参战打了多长时间？<br>答案：<strong>4年零2个月</strong><br>**2、**第二次世界大战，美国参战打了<br>答案：<strong>3年零9个月</strong><br>**3、**中国人民的抗日战争共打了<br>答案：<strong>14年</strong><br>**4、**中国人民以巨大民族牺牲支撑了世界反法西斯战争的东方主战场。共伤亡（）万人？<br>答案：<strong>3500</strong><br>**5、**国民党军队歼灭日军约（）万人。<br>答案：<strong>53</strong><br>**6、**中国共产党在抗日战争中的“中流砥柱“作用体现在以下方面<br>答案：<strong>统一战线；先锋模范作用；理论指导</strong><br>**7、**抗日战争中的战绩统计：国民党军队歼灭日军总数（）共产党军队歼灭日军总数（）共产党军队歼灭伪军总数（）<br>答案：<strong>53万、52.7万、117万</strong><br>**8 、**毛泽东军事思想的核心内容<br>答案：<strong>全选</strong><br>**9、**以下哪些是发生在井冈山时期的？<br>答案：<strong>三湾改编；“支部建在连上”</strong><br>**10、**毛泽东主席给红军规定的“三大任务“是？<br>答案：<strong>生产队；工作队；战斗队</strong></p>
 <h2 id="第五章单元测试"><a href="#第五章单元测试" class="headerlink" title="第五章单元测试"></a>第五章单元测试</h2><p>**1、**以舰载机为主要武器并作为其海上活动基地的大型水面战斗舰艇是<br>答案：<strong>航空母舰</strong><br>**2、**以下哪一个不属于“宙斯盾”作战系统分系统的是<br>答案：<strong>电子对抗分系统</strong><br><strong>3、<strong>以下哪一个不属于舰载防空导弹系统的是<br>答案：</strong>“白蛉”</strong><br>**4、**我国2015年“9.3胜利日”大阅兵，参阅装备中新型武器装备占（）向世界展现了我国军事科技的最新成果和先进水平。<br>答案：<strong>84%</strong><br>**5、**美国在（）年研制出世界上第一台电子计算机，主要用于计算弹道导弹参数。<br>答案：<strong>1946</strong><br>**6、**美国福特级核动力航母的优势是？<br>答案：<strong>电磁弹射；支持激光武器；需要的人员少</strong><br><strong>7、<strong>以下哪一个选项的反舰导弹是不属于中国的？<br>答案：</strong>“白蛉”、“红宝石”反舰导弹；“花岗岩”反舰导弹；“战斧”、“鱼叉”反舰导弹</strong><br>**8、**航母战斗群必须具备以下能力<br>答案：<strong>反潜；综合补给；防空</strong><br>**9、**下列哪个不是我国的舰载中远程防空导弹？<br>答案：<strong>东26；歼20；歼14</strong><br>**10、**我军反航母利器和我军争夺制空权的利器分别（）和（），以下选项错误的是？<br>答案：<strong>海红9、歼20；东26、海红9；歼20、东26</strong></p>
 
-  </article>
+    </article>
+  </div>
 
   
     
@@ -240,15 +257,6 @@
 
   
   
-  <div class="nexmoe-post-meta nexmoe-rainbow">
-    
-        <a class="nexmoefont icon-appstore-fill -link" href="/categories/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/">生活随笔</a>
-    
-    
-        <a class="nexmoefont icon-tag-fill -none-link" href="/tags/%E7%9F%A5%E5%88%B0/" rel="tag">知到</a> <a class="nexmoefont icon-tag-fill -none-link" href="/tags/%E7%AD%94%E6%A1%88/" rel="tag">答案</a>
-    
-</div>
-
   <div class="nexmoe-post-footer">
     <section class="nexmoe-comment">
     <!-- Unpkg -->
@@ -272,12 +280,13 @@ var dsqjs = new DisqusJS({
   </div>
 </div>
     </div>
-  </div>
+  </main>
+  <button id="nexmoe-back-to-top" class="nexmoe-back-to-top" type="button" aria-label="返回顶部" aria-hidden="true" tabindex="-1"><span aria-hidden="true">↑</span></button>
   <script src="/lib/lazysizes.min.js"></script>
 <script src="/lib/highlight/highlight.min.js"></script>
 <script src="/lib/mdui_043tiny/js/mdui.min.js"></script>
 <script>
-	hljs.initHighlightingOnLoad();
+  hljs.initHighlightingOnLoad();
 </script>
 
 <script src="/lib/jquery.slim.min.js"></script>
@@ -285,7 +294,9 @@ var dsqjs = new DisqusJS({
 
 
 <script src="/lib/copy.js"></script>
- <script src="/js/app.js?v=1795882435258"></script>
+
+<script src="/js/search.js" defer></script>
+<script src="/js/app.js?v=1795970533514"></script>
 
 </body>
 
