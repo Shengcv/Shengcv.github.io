@@ -206,3 +206,70 @@ $("table")
     if (!toc || !article) return;
     if (!article.querySelector('h1,h2,h3,h4,h5,h6')) toc.style.display = 'none';
 })();
+
+/* 回到顶部按钮：宽屏放在正文玻璃面板右缘外侧；窄屏放不出去时，改放面板内部右下角（卡片右侧留白里，不压卡片） */
+(function () {
+    var btn = document.getElementById('nexmoe-back-to-top');
+    if (!btn) return;
+    var BASE = 44, SMALL = 34, GAP = 18, MIN_RIGHT = 8;
+    var size = BASE;
+    function setSize(px) {
+        size = px;
+        btn.style.width = px + 'px';
+        btn.style.height = px + 'px';
+        btn.style.lineHeight = px + 'px';
+    }
+    function clearInline() {
+        btn.style.right = '';
+        btn.style.width = '';
+        btn.style.height = '';
+        btn.style.lineHeight = '';
+        btn.classList.remove('is-inside');
+    }
+    function positionBackToTop() {
+        if (window.innerWidth < 1024) { clearInline(); return; }
+        var panel = document.querySelector('#nexmoe-content .nexmoe-primary');
+        if (!panel) return;
+        var vw = document.documentElement.clientWidth || window.innerWidth;
+        var panelRect = panel.getBoundingClientRect();
+        var panelRight = panelRect.right;
+        var right;
+
+        // 1) 优先完全放到面板外侧
+        setSize(BASE);
+        right = Math.round(vw - (panelRight + GAP) - BASE);
+        if (right >= MIN_RIGHT) {
+            btn.classList.remove('is-inside');
+            btn.style.right = right + 'px';
+            return;
+        }
+        setSize(SMALL);
+        right = Math.round(vw - (panelRight + GAP) - SMALL);
+        if (right >= MIN_RIGHT) {
+            btn.classList.remove('is-inside');
+            btn.style.right = right + 'px';
+            return;
+        }
+
+        // 2) 窄屏：面板内侧右下角，取「卡片右缘 → 面板右缘」那段留白居中
+        var cards = document.querySelectorAll('.nexmoe-posts .nexmoe-post, #nexmoe-content .nexmoe-post--page');
+        var cardMax = 0;
+        for (var i = 0; i < cards.length; i++) {
+            var cr = cards[i].getBoundingClientRect().right;
+            if (cr > cardMax) cardMax = cr;
+        }
+        var strip = panelRight - cardMax;
+        btn.classList.add('is-inside');
+        if (strip >= SMALL + 6) {
+            var left = cardMax + (strip - SMALL) / 2;
+            btn.style.right = Math.max(4, Math.round(vw - left - SMALL)) + 'px';
+        } else {
+            btn.style.right = Math.max(4, Math.round(vw - panelRight + 10)) + 'px';
+        }
+    }
+    var timer = null;
+    function schedule() { clearTimeout(timer); timer = setTimeout(positionBackToTop, 120); }
+    positionBackToTop();
+    window.addEventListener('load', positionBackToTop);
+    window.addEventListener('resize', schedule);
+})();

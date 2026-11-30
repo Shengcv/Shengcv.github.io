@@ -6223,6 +6223,59 @@ body > .nexmoe-post-right.nexmoe-toc-outside::before,
   box-shadow: none !important;
   background-image: none !important;
 }
+.mdui-appbar .mdui-toolbar > a.mdui-btn.mdui-btn-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+.mdui-appbar .mdui-toolbar > a.mdui-btn.mdui-btn-icon > img {
+  position: static !important;
+  display: block !important;
+  width: 34px !important;
+  height: 34px !important;
+  margin: 0 !important;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+@media (max-width: 1023px) {
+  #drawer.mdui-drawer {
+    background: #f6f3fd !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    transition: transform 0.26s cubic-bezier(0.22, 0.61, 0.36, 1) !important;
+    will-change: transform;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  #drawer.mdui-drawer * {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  #nexmoe-drawer-scrim {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: rgba(30,27,52,0.34) !important;
+    transition: opacity 0.26s cubic-bezier(0.22, 0.61, 0.36, 1) !important;
+  }
+}
+@media (max-width: 1023px) {
+  #drawer.mdui-drawer {
+    box-shadow: 10px 0 26px -16px rgba(71,54,120,0.35) !important;
+  }
+}
+#nexmoe-back-to-top.is-inside {
+  background: rgba(255,255,255,0.92) !important;
+  border: 1px solid rgba(38,37,30,0.12) !important;
+  box-shadow: 0 10px 22px -14px rgba(38,37,30,0.45), inset 0 1px 0 rgba(255,255,255,0.7) !important;
+  color: #3a3f52 !important;
+}
+#nexmoe-back-to-top.is-inside:hover {
+  background: #fff !important;
+  color: #1f2430 !important;
+}
 @-moz-keyframes shake-it {
   0% {
     text-shadow: 0 0 rgba(0,255,255,0.5), 0 0 rgba(255,0,0,0.5);
